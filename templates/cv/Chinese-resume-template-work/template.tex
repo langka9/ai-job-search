@@ -1,0 +1,233 @@
+% !TEX program = xelatex
+% =============================================================================
+% 中文求职简历 LaTeX 模板
+% Author: Kody
+% Repository: https://github.com/kodyyu1126/Chinese-resume-template-work
+% Compiler: XeLaTeX
+%
+% 快速修改指南：
+% 1. 在"个人信息头部"中替换姓名、联系方式、求职意向和头像。
+% 2. 在"教育背景"中替换学校、专业、成绩排名和课程信息。
+% 3. 在实习经历、项目经历、校园经历与荣誉技能模块中增删示例内容。
+% 4. 如需调整样式，可修改下方的字体、页面边距与 sectioncolor 配置。
+% =============================================================================
+\documentclass[11pt,a4paper,fontset=none]{ctexart}
+
+% ── 字体设置 ──────────────────────────────────────────────
+% 若需在 Overleaf 使用自定义字体，可将已授权的字体文件放入 fonts/ 文件夹，
+% 并按 STSong.ttf、STHeiti.ttf、STKaiti.ttf 命名；macOS 本地默认使用系统华文系列。
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
+
+\newif\ifuseuploadedcjkfonts
+\IfFileExists{fonts/STSong.ttf}{
+    \IfFileExists{fonts/STHeiti.ttf}{
+        \IfFileExists{fonts/STKaiti.ttf}{\useuploadedcjkfontstrue}{}
+    }{}
+}{}
+
+\newif\ifusesystemcjkfonts
+\IfFontExistsTF{STSong}{
+    \IfFontExistsTF{STHeiti}{
+        \IfFontExistsTF{STKaiti}{\usesystemcjkfontstrue}{}
+    }{}
+}{}
+
+\newif\ifusewindowscjkfonts
+\IfFontExistsTF{SimSun}{
+    \IfFontExistsTF{SimHei}{
+        \IfFontExistsTF{KaiTi}{\usewindowscjkfontstrue}{}
+    }{}
+}{}
+
+\ifuseuploadedcjkfonts
+    \setCJKmainfont[
+        Path = fonts/,
+        BoldFont = STHeiti.ttf,
+        ItalicFont = STKaiti.ttf
+    ]{STSong.ttf}
+    \setCJKsansfont[Path = fonts/]{STHeiti.ttf}
+    \setCJKmonofont[Path = fonts/]{STHeiti.ttf}
+\else\ifusesystemcjkfonts
+    \setCJKmainfont[
+        BoldFont = STHeiti,
+        ItalicFont = STKaiti
+    ]{STSong}
+    \setCJKsansfont{STHeiti}
+    \setCJKmonofont{STHeiti}
+\else\ifusewindowscjkfonts
+    \setCJKmainfont[
+        BoldFont = SimHei,
+        ItalicFont = KaiTi
+    ]{SimSun}
+    \setCJKsansfont{SimHei}
+    \setCJKmonofont{SimHei}
+\else
+    \setCJKmainfont[
+        BoldFont = Noto Sans CJK SC,
+        ItalicFont = Noto Serif CJK SC
+    ]{Noto Serif CJK SC}
+    \setCJKsansfont{Noto Sans CJK SC}
+    \setCJKmonofont{Noto Sans CJK SC}
+\fi
+\fi
+\fi
+
+% ── 页面布局 ──────────────────────────────────────────────
+\usepackage{geometry}
+\geometry{a4paper, left=1.5cm, right=1.5cm, top=1.5cm, bottom=1.5cm}
+
+% ── 颜色定义 ──────────────────────────────────────────────
+\usepackage{xcolor}
+\definecolor{sectioncolor}{RGB}{46,116,181}
+\definecolor{linkcolor}{RGB}{0,112,192}
+\definecolor{textcolor}{RGB}{0,0,0}
+
+% ── 标题格式 ──────────────────────────────────────────────
+\usepackage{titlesec}
+\titleformat{\section}
+    {\Large\bfseries\color{sectioncolor}}
+    {}
+    {0em}
+    {\uppercase}
+    [\vspace{-0.8em}\rule{\textwidth}{1pt}]
+\titlespacing{\section}{0pt}{0.1em}{0.1em}
+
+% ── 列表格式 ──────────────────────────────────────────────
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, nosep, topsep=0.2em, itemsep=0.1em, parsep=0em}
+
+% ── 图片与排版 ────────────────────────────────────────────
+\usepackage{graphicx}
+\setkeys{Gin}{draft=false}
+\usepackage[export]{adjustbox}
+\usepackage{calc}
+
+% ── 表格 ─────────────────────────────────────────────────
+\usepackage{tabularx}
+\usepackage{multirow}
+
+% ── 图标与超链接 ──────────────────────────────────────────
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=linkcolor, urlcolor=linkcolor}
+
+% ── 全局样式 ──────────────────────────────────────────────
+\color{textcolor}
+\linespread{1.15}
+\pagestyle{empty}
+
+% ── 自定义命令 ────────────────────────────────────────────
+\newcommand{\daterange}[1]{{\textbf{#1}}}
+\newcommand{\entrytitle}[1]{{\textbf{#1}}}
+
+% ============================================================
+\begin{document}
+% ============================================================
+
+% ── 个人信息头部：修改姓名、出生年月、电话、求职意向、邮箱和头像 ──
+\noindent
+\begin{minipage}[t]{0.7\textwidth}
+    \vspace*{-2.5em}
+    \begin{center}
+        {\Huge\bfseries\color{sectioncolor} [YOUR_NAME]} \\[1.5em]
+        \hspace{3em}
+        \begin{tabular}{@{}ll@{\hspace{2.5em}}ll@{}}
+            \textbf{出生年月：} & [YOUR_BIRTHDATE]   & \textbf{电话：} & [YOUR_PHONE] \\[0.4em]
+            \textbf{求职意向：} & [TARGET_ROLE]  & \textbf{邮箱：} & [YOUR_EMAIL] \\
+        \end{tabular}
+    \end{center}
+\end{minipage}%
+\begin{minipage}[t]{0.3\textwidth}
+    \vspace*{-2.5em}
+    \begin{flushright}
+        \adjustbox{valign=t, raise=-0.7em}{
+            % 头像：替换为自己的图片；建议使用 3:4 左右的竖版证件照。
+            \includegraphics[width=2.8cm,height=3.3cm,keepaspectratio]{assets/profile-photo.png}
+        }
+    \end{flushright}
+\end{minipage}
+
+\vspace{0.3em}
+
+% ── 教育背景：替换学校、专业、时间、GPA、排名和主修课程 ──
+\section*{教育背景}
+\vspace{-0.3em}
+
+\noindent
+\begin{tabular}{@{}p{7cm}@{}}
+    \textbf{[UNIVERSITY_NAME]}
+\end{tabular}
+\begin{tabular}{@{}p{7cm}@{}}
+    \textbf{[MAJOR]}
+\end{tabular}
+\hfill\textbf{[EDUCATION_START_DATE] \textasciitilde{} [EDUCATION_END_DATE]}
+
+\par\noindent
+$\bullet$ \textbf{GPA：}[YOUR_GPA] \hspace{4em} \textbf{专业排名：}[YOUR_RANKING]
+
+\par\noindent
+$\bullet$ \textbf{主修课程：}[YOUR_COURSES]
+
+% ── 实习经历：保留两段示例，可替换单位、岗位、时间与量化成果 ──
+\section*{实习经历}
+\vspace{-0.1em}
+
+\noindent
+\entrytitle{[COMPANY_NAME ｜ JOB_TITLE}
+\hfill \daterange{START_DATE \textasciitilde{} END_DATE}
+
+\par\noindent
+$\bullet$ \textbf{RESPONSIBILITY_AREA：}DESCRIPTION_OF_WORK_AND_ACHIEVEMENT_WITH_QUANTIFIED_RESULTS.
+
+\noindent
+\entrytitle{COMPANY_NAME_2 ｜ JOB_TITLE_2}
+\hfill \daterange{START_DATE_2 \textasciitilde{} END_DATE_2}
+
+\par\noindent
+$\bullet$ \textbf{RESPONSIBILITY_AREA：}DESCRIPTION_OF_WORK_AND_ACHIEVEMENT_WITH_QUANTIFIED_RESULTS.
+
+% ── 项目经历：保留两段示例，可替换项目名称、角色、时间与成果 ──
+\section*{项目经历}
+\vspace{-0.1em}
+
+\noindent
+\entrytitle{PROJECT_NAME ｜ ROLE}
+\hfill \daterange{START_DATE \textasciitilde{} END_DATE}
+
+\par\noindent
+$\bullet$ \textbf{项目概述：}PROJECT_DESCRIPTION.
+
+\par\noindent
+$\bullet$ \textbf{核心职责：}CORE_RESPONSIBILITIES.
+
+\noindent
+\entrytitle{PROJECT_NAME_2 ｜ ROLE_2}
+\hfill \daterange{START_DATE_2 \textasciitilde{} END_DATE_2}
+
+\par\noindent
+$\bullet$ \textbf{项目概述：}PROJECT_DESCRIPTION_2.
+
+\par\noindent
+$\bullet$ \textbf{核心职责：}CORE_RESPONSIBILITIES_2.
+
+% ── 校园经历：保留一段学生工作、社团或志愿服务经历 ────────
+\section*{校园经历}
+\vspace{-0.1em}
+
+\noindent
+\entrytitle{ORGANIZATION_NAME ｜ ROLE}
+\hfill \daterange{START_DATE \textasciitilde{} END_DATE}
+
+\par\noindent
+$\bullet$ \textbf{WORK_AREA：}DESCRIPTION_OF_ACTIVITIES_AND_ACHIEVEMENTS.
+
+% ── 荣誉技能：替换证书、技能和获奖经历 ──────────────────
+\section*{荣誉技能}
+\vspace{-0.1em}
+\noindent $\bullet$ \textbf{专业证书：}[YOUR_CERTIFICATES]
+
+\noindent $\bullet$ \textbf{专业技能：}[YOUR_SKILLS]
+
+\noindent $\bullet$ \textbf{在校荣誉：}[YOUR_HONORS]
+
+\end{document}

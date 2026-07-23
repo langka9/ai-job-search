@@ -1,0 +1,75 @@
+{
+  "target": "egfr",
+  "goal": "筛选 EGFR 潜在抑制剂",
+  "literature_summary": "EGFR（表皮生长因子受体）是非小细胞肺癌等实体瘤的关键驱动靶点；已上市抑制剂（Gefitinib、Erlotinib、Osimertinib）均以 4-苯胺基喹唑啉或类似杂环骨架占据 ATP 结合口袋。文献提示：疏水区芳香环与铰链区氢键供体/受体是活性的主要决定因素。",
+  "predictions": [
+    {
+      "name": "Erlotinib",
+      "smiles": "COCCOC1=CC2=C(N=CN=C2C=C1OC)NC3=CC=CC(=C3)C#C",
+      "binding_probability": 0.808,
+      "active": true,
+      "rank": 1,
+      "key_groups": [
+        "4-anilinoquinazoline",
+        "ethynylphenyl"
+      ]
+    },
+    {
+      "name": "Gefitinib",
+      "smiles": "COC1=CC2=C(N=CN=C2C=C1OCCCN3CCOCC3)NC4=CC(=C(C=C4)Cl)F",
+      "binding_probability": 0.769,
+      "active": true,
+      "rank": 2,
+      "key_groups": [
+        "4-anilinoquinazoline"
+      ]
+    },
+    {
+      "name": "Caffeine",
+      "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+      "binding_probability": 0.205,
+      "active": false,
+      "rank": 3,
+      "key_groups": [
+        "methylxanthine"
+      ]
+    },
+    {
+      "name": "Paracetamol",
+      "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+      "binding_probability": 0.191,
+      "active": false,
+      "rank": 4,
+      "key_groups": []
+    },
+    {
+      "name": "Aspirin",
+      "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+      "binding_probability": 0.174,
+      "active": false,
+      "rank": 5,
+      "key_groups": [
+        "carboxyl"
+      ]
+    }
+  ],
+  "interpretability": {
+    "type_I_groups": [
+      "4-anilinoquinazoline"
+    ],
+    "type_II_groups": [
+      "ethynylphenyl",
+      "morpholine"
+    ],
+    "rationale": "在 2 个预测活性分子中观察到关键基团 4-anilinoquinazoline, ethynylphenyl，与靶点 egfr 已知 binder 的结构特征一致，支持预测结论的化学合理性。"
+  },
+  "confidence": 0.904,
+  "abstain": false,
+  "abstain_reason": "",
+  "provenance": {
+    "预测内核": "DL-FSG (ICBBB 2026) / DTFF-MambaDTI (ESWA 在审)（mock 推理）",
+    "可解释性": "双层级评分函数（分子级移除-观测 + 靶点级 I/II 型归纳）",
+    "文献背景": "内置知识库（对接文献检索 API 的占位实现）",
+    "执行引擎": "串行回退（未安装 langgraph）"
+  }
+}

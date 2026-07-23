@@ -84,16 +84,26 @@ Degree certificates, transcripts, and any official qualifications.
 
 ## references/
 
-Reference letters from former managers, supervisors, or collaborators.
+Reference letters from former managers, supervisors, or collaborators, **and work portfolios** — the candidate's own historical work products (published papers, projects, internship records) used as source material for CV writing.
 
-**Supported formats:** `.pdf`, `.txt`, `.md`
+**Reference letters — supported formats:** `.pdf`, `.txt`, `.md`
 
-**What `/setup` extracts:**
+**What `/setup` extracts from reference letters:**
 - Referee name, title, and organization
 - Specific quotes and assessments (added to the references section of `01-candidate-profile.md`)
 - Competency language used by referees (adds behavioral signal to `02-behavioral-profile.md`)
 
-**Naming:** Use the referee's name, e.g. `reference_ole_frandsen.pdf`.
+**Work portfolios (`*_work/` subdirectories):**
+Organized into subdirectories by domain: `agent_work/`, `biotech_work/`, `image_work/`, `internship_work/`. Each subdirectory contains its own `README.md` describing the work and publication status.
+
+**What `/setup` and `/expand` extract from work portfolios:**
+- Published papers: title, venue, date, contribution, technologies used
+- Projects: problem addressed, methods, outcomes, tools/frameworks
+- Internship records: company, role, technologies, achievements
+- Competency signals from the work content itself
+
+**Naming for reference letters:** Use the referee's name, e.g. `reference_ole_frandsen.pdf`.
+**Naming for work portfolios:** One subdirectory per work area, with a `README.md` inside each.
 
 ---
 

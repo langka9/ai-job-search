@@ -1,0 +1,6 @@
+name,smiles,note
+Gefitinib,COC1=CC2=C(N=CN=C2C=C1OCCCN3CCOCC3)NC4=CC(=C(C=C4)Cl)F,已知 EGFR 抑制剂（阳性对照，PubChem CID 123631）
+Erlotinib,COCCOC1=CC2=C(N=CN=C2C=C1OC)NC3=CC=CC(=C3)C#C,已知 EGFR 抑制剂（阳性对照，PubChem CID 176870）
+Aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,日常药物（阴性对照，PubChem CID 2244）
+Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,日常化合物（阴性对照，PubChem CID 2519）
+Paracetamol,CC(=O)NC1=CC=C(C=C1)O,日常药物（阴性对照，PubChem CID 1983）

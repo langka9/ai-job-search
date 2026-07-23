@@ -1,0 +1,2 @@
+1. 仔细阅读`documents\references`目录下的`*_work`子目录的所有文件，并构建一个同名的 markdown 文件，记录每个工作的重要内容，使得能了解工作的前因后果和重要组成以及达到的收益和成果。比如`documents\references\agent_work\ADHD`的同名 markdown 文件为 `documents\references\agent_work\ADHD.md`。然后，更新其中的`README.md`文件，说明同名 markdown 文件的作用，便于以后查阅的时候，不再需要重新阅读原始文件。
+2. 这个规则也更新到`CLAUDE.md`和`AGENTS.md`中，首先阅读`documents\references\agent_work`目录下各工作的同名 markdown 文件，如果没有，再去阅读原始文件，并动态创建一个同名的 markdown 文件，记录核心内容，且同步更新其中的`README.md`文件。

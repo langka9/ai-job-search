@@ -1,0 +1,168 @@
+% !TEX program = xelatex
+\documentclass[11pt,a4paper,fontset=none]{ctexart}
+
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
+
+\newif\ifuseuploadedcjkfonts
+\IfFileExists{fonts/STSong.ttf}{
+    \IfFileExists{fonts/STHeiti.ttf}{
+        \IfFileExists{fonts/STKaiti.ttf}{\useuploadedcjkfontstrue}{}
+    }{}
+}{}
+
+\newif\ifusesystemcjkfonts
+\IfFontExistsTF{STSong}{
+    \IfFontExistsTF{STHeiti}{
+        \IfFontExistsTF{STKaiti}{\usesystemcjkfontstrue}{}
+    }{}
+}{}
+
+\ifuseuploadedcjkfonts
+    \setCJKmainfont[
+        Path = fonts/,
+        BoldFont = STHeiti.ttf,
+        ItalicFont = STKaiti.ttf
+    ]{STSong.ttf}
+    \setCJKsansfont[Path = fonts/]{STHeiti.ttf}
+    \setCJKmonofont[Path = fonts/]{STHeiti.ttf}
+\else\ifusesystemcjkfonts
+    \setCJKmainfont[
+        BoldFont = STHeiti,
+        ItalicFont = STKaiti
+    ]{STSong}
+    \setCJKsansfont{STHeiti}
+    \setCJKmonofont{STHeiti}
+\else
+    \setCJKmainfont[
+        BoldFont = Noto Sans CJK SC,
+        ItalicFont = Noto Serif CJK SC
+    ]{Noto Serif CJK SC}
+    \setCJKsansfont{Noto Sans CJK SC}
+    \setCJKmonofont{Noto Sans CJK SC}
+\fi
+\fi
+
+\usepackage{geometry}
+\geometry{a4paper, left=1.5cm, right=1.5cm, top=1.5cm, bottom=1.5cm}
+
+\usepackage{xcolor}
+\definecolor{sectioncolor}{RGB}{46,116,181}
+\definecolor{linkcolor}{RGB}{0,112,192}
+\definecolor{textcolor}{RGB}{0,0,0}
+
+\usepackage{titlesec}
+\titleformat{\section}
+    {\Large\bfseries\color{sectioncolor}}
+    {}
+    {0em}
+    {\uppercase}
+    [\vspace{-0.8em}\rule{\textwidth}{1pt}]
+\titlespacing{\section}{0pt}{0.1em}{0.1em}
+
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, nosep, topsep=0.2em, itemsep=0.1em, parsep=0em}
+
+\usepackage{graphicx}
+\setkeys{Gin}{draft=false}
+\usepackage[export]{adjustbox}
+\usepackage{calc}
+
+\usepackage{tabularx}
+\usepackage{multirow}
+
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=linkcolor, urlcolor=linkcolor}
+
+\color{textcolor}
+\linespread{1.15}
+\pagestyle{empty}
+
+\newcommand{\daterange}[1]{{\textbf{#1}}}
+\newcommand{\entrytitle}[1]{{\textbf{#1}}}
+
+\begin{document}
+
+\noindent
+\begin{minipage}[t]{0.7\textwidth}
+    \vspace*{-2.5em}
+    \begin{center}
+        {\Huge\bfseries\color{sectioncolor} 张三} \\[1.5em]
+        \hspace{3em}
+        \begin{tabular}{@{}ll@{\hspace{2.5em}}ll@{}}
+            \textbf{出生年月：} & 1995.06   & \textbf{电话：} & 138-0000-1234 \\[0.4em]
+            \textbf{求职意向：} & 算法工程师  & \textbf{邮箱：} & zhangsan@example.com \\
+        \end{tabular}
+    \end{center}
+\end{minipage}%
+\begin{minipage}[t]{0.3\textwidth}
+    \vspace*{-2.5em}
+    \begin{flushright}
+        \adjustbox{valign=t, raise=-0.7em}{
+            \includegraphics[width=2.8cm,height=3.3cm,keepaspectratio]{assets/profile-photo.png}
+        }
+    \end{flushright}
+\end{minipage}
+
+\vspace{0.3em}
+
+\section*{教育背景}
+\vspace{-0.3em}
+
+\noindent
+\begin{tabular}{@{}p{7cm}@{}}
+    \textbf{北京大学}
+\end{tabular}
+\begin{tabular}{@{}p{7cm}@{}}
+    \textbf{计算机科学与技术}
+\end{tabular}
+\hfill\textbf{2018.09 \textasciitilde{} 2022.06}
+
+\par\noindent
+$\bullet$ \textbf{GPA：}3.8/4.0 \hspace{4em} \textbf{专业排名：}前5\%
+
+\par\noindent
+$\bullet$ \textbf{主修课程：}机器学习、深度学习、计算机视觉、自然语言处理、数据结构等。
+
+\section*{实习经历}
+\vspace{-0.1em}
+
+\noindent
+\entrytitle{字节跳动 ｜ 算法实习生}
+\hfill \daterange{2021.06 \textasciitilde{} 2021.09}
+
+\par\noindent
+$\bullet$ \textbf{推荐系统：}参与抖音推荐算法优化，通过特征工程和模型调优将点击率提升3.2\%，日均影响千万级用户推荐结果。
+
+\par\noindent
+$\bullet$ \textbf{数据分析：}使用Spark处理TB级用户行为数据，构建用户画像特征库，为A/B测试提供数据支撑。
+
+\noindent
+\entrytitle{腾讯 ｜ 后端开发实习生}
+\hfill \daterange{2020.07 \textasciitilde{} 2020.09}
+
+\par\noindent
+$\bullet$ \textbf{接口开发：}基于Go语言开发微信支付回调处理服务，独立完成签名验证、订单状态更新与幂等性化推荐接口，支撑日均50万次调用。
+
+\section*{项目经历}
+\vspace{-0.1em}
+
+\noindent
+\entrytitle{智能问答系统 ｜ 核心开发者}
+\hfill \daterange{2022.01 \textasciitilde{} 2022.05}
+
+\par\noindent
+$\bullet$ \textbf{项目概述：}基于Transformer架构构建中文智能问答系统，采用BERT预训练+领域微调方案，在CQA数据集上达到87.3\%准确率。
+
+\par\noindent
+$\bullet$ \textbf{核心职责：}负责模型训练流程搭建、数据清洗与增强策略设计，以及Flask API服务部署。
+
+\section*{荣誉技能}
+\vspace{-0.1em}
+\noindent $\bullet$ \textbf{专业证书：}CET-6（580）、AWS Certified Solutions Architect。
+
+\noindent $\bullet$ \textbf{专业技能：}Python、PyTorch、TensorFlow、Go、SQL、Docker、Kubernetes。
+
+\noindent $\bullet$ \textbf{在校荣誉：}ACM-ICPC区域赛银奖、国家奖学金（2020、2021）。
+
+\end{document}

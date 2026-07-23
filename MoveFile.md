@@ -1,0 +1,1 @@
+阅读 CLAUDE.md 了解这个项目的目录结构。然后 documents\references\README.md 里记录了我在 documents\references 中存放了什么文件，这些文件是用来给你写简历的时候准备的。templates\cv\Chinese-resume-template-work 是我新增的简历模板，后续使用这个模板制作简历。但是我并没有按照 CLAUDE.md 的要求，把这些文件放在它应该在的地方。`*_work`目录的内容，都是我的历史工作，是用来写简历的重要参考资料。现在你按照 CLAUDE.md 的要求，把这些文件进行移动到相应的目录，移动后更新涉及的 README.md
