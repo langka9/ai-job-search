@@ -59,6 +59,23 @@ cd cv && xelatex -interaction=nonstopmode main_DP_Technology_AI4S.tex
 ```
 检查：PDF 恰好 1 页、头部表格对齐、照片正常、无字体报错；然后清理 .aux/.log/.out 产物。
 
+---
+
+## 2026-07-24 修订与编译完成记录
+
+### 指数科技摘要同步（ShenzhenIndexTech.md 更新版）
+- **日期更正**：2026.07 至今 → **2025.08 ~ 2025.12**；实习时间线重排为 指数科技(2025.08-12) → 港都会(2025.02-08) → 网易(2024.03-08)（简历与主页同步）。
+- **内容重写**：按保密摘要改为方法论叙事——SYS（需求粒度引导/最小系统假设/正交模块化/知识库分级检索（小库 Prompt 注入/大库 RAG)/跨模型交叉校验）、REVER（规则细化量化/工具初检+分组 LLM 复查/程序化预检+预检代码注入 Prompt/中间格式转换 JSON+Mermaid/辐射式影响分析增量重检）、Vibe Coding 三层知识工程（不变，删去 P0 Bug/43 TS 错误/FastAPI/Dify/DashScope 等旧摘要细节）。专业技能行同步删「Dify 工作流、FastAPI + React 全栈开发」，加 TypeScript、LLM 工作流编排。
+
+### 简历编译（TeX Live 2026 已完成安装）
+- **安装路径**：`D:\Software\texlive\2026\bin\windows`（非默认 C:\texlive，PATH 在 Machine 环境变量里，Git Bash 需手动 export）。
+- **最终版式（2026-07-24 定稿）**：10pt + **\linespread 1.16** + geometry 上下 1.2cm。用户手动编辑 tex（bullet 标签精简为「设计方案系统/规则校验系统/Vibe Coding 工程」、实习条目间加 \vspace{1em}、港都会 AI4S bullet 标注「ICBBB 2026，一作」）后溢出至 2 页，linespread 1.19→1.16 重新收敛为 1 页且铺满（底部余量 40pt ≈ 边距）。此前调试记录：11pt 太密集→10pt；10pt@1.08 底部余 4 行→1.19 铺满；1.22 溢出。调优方法 = PyMuPDF 读文本块 y 坐标量化余量后二分——勿用 sed 替换 \linespread（GNU sed \l 陷阱）。
+- **ATS 校验通过**：`pdftotext -enc UTF-8 -layout`（注意不带 -enc 时 choco 版 poppler 输出非 UTF-8）；0 cid 标记、URL/邮箱/电话均为字面文本、13 个关键词全覆盖。
+- 产物：`cv/main_DP_Technology_AI4S.pdf`（1 页），aux 已清理。
+
+### 主页外链最终态
+MolScout 卡片无任何出站链接与按钮（GitHub 占位与「索取项目提议」均按用户要求删除），纯展示：描述 + 工作流 + 3 图画廊。
+
 ## 2026-07-23 修订（ResumeProblem.md，用户 9 条要求）
 
 1. **主页移除代码仓库链接**：demo 卡片 GitHub 占位按钮删除；随后用户进一步要求删除「索取项目提议（500 字）与说明文档」按钮——MolScout 卡片现为纯展示（描述 + 工作流 + 图廊），无任何出站/锚点按钮；homepage/README.md 部署清单同步标注。

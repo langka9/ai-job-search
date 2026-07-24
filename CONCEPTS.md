@@ -19,7 +19,10 @@ The `job` conda environment containing all Python dependencies required by this 
 Each subdirectory under `documents/` has a specific purpose defined in `documents/README.md`: `cv/` (master CV), `linkedin/` (LinkedIn export), `diplomas/` (certificates), `references/` (reference letters + work portfolios), `postings/` (job posting text), `applications/` (past application records). Files must be placed in the correct subdirectory for framework commands (`/setup`, `/expand`, `/apply`) to find them.
 
 ### Work Portfolio (`*_work` directories)
-Subdirectories under `documents/references/` holding the candidate's own historical work products (published papers, projects, internship records) used as source material for CV writing. Distinct from reference letters (which are from third parties about the candidate). Each has its own `README.md` describing contents and publication status.
+Subdirectories under `documents/references/` holding the candidate's own historical work products (published papers, projects, internship records) used as source material for CV writing. Distinct from reference letters (which are from third parties about the candidate). Each has its own `README.md` describing contents and publication status. Each project inside also has a same-named Portfolio Summary File that is read before the original sources.
+
+### Portfolio Summary File
+A same-named `.md` file placed alongside each project inside a Work Portfolio directory (e.g. `NetEase.md` for the NetEase internship) that captures the project's background, key contributions, results, and demonstrated skills. Project rules require reading this summary before the original source files, and creating it — plus a row in the directory README's summary table — when it does not yet exist. For confidential work the summary describes only technologies and methods, never specific business.
 
 ### /add-template Registration
 The process of formally registering a custom LaTeX template with the `/apply` workflow. Steps: (1) source analysis → (2) create `template.tex` with `[PLACEHOLDER]` tokens → (3) create `TEMPLATE.md` manifest → (4) mandatory test compile → (5) activate via managed block in `05-cv-templates.md` or `06-cover-letter-templates.md`. A template is not usable by `/apply` until activated.
@@ -29,3 +32,11 @@ A managed block (between `BEGIN ACTIVE-TEMPLATE` / `END ACTIVE-TEMPLATE` markers
 
 ### Chinese-resume-template-work
 A custom CV template for Chinese job applications using `ctexart` documentclass, XeLaTeX engine, 1-page format, with 3-level CJK font fallback (uploaded fonts → macOS system fonts → Noto CJK). Registered at `templates/cv/Chinese-resume-template-work/`.
+
+## Application Demo Package
+
+### MolScout
+The candidate's drug-discovery agent demo submitted with the DP Technology 追光计划 application. Two tracks sharing one prediction kernel (the candidate's published DL-FSG/DTFF models): a virtual-screening track (retrieve → predict → interpret → confidence-gated report) and a molecular-optimization track in which natural-language goals are compiled into executable verifier programs whose all-pass/binary output serves as the GRPO reward (RLVR). The published models double as the reward's affinity-verification signal.
+
+### Real-but-Degradable Demo
+The house design pattern for all runnable demo code in this repo: algorithm mechanics are implemented faithfully (same structure as the production/paper path, only data scale reduced), while every heavy dependency (torch, rdkit, langgraph, LLM API) has a deterministic zero-dependency fallback selected automatically at import time. Degradation boundaries are always declared — in code comments, in the README capability-boundary section, and in the output's provenance fields — and every number quoted in docs must come from a real seeded run, never hand-written.

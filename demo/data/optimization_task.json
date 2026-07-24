@@ -1,0 +1,16 @@
+{
+  "target": "egfr",
+  "reference": {
+    "name": "Gefitinib",
+    "smiles": "COC1=CC2=C(N=CN=C2C=C1OCCCN3CCOCC3)NC4=CC(=C(C=C4)Cl)F",
+    "note": "已上市 EGFR 抑制剂（阳性先导，PubChem CID 123631）"
+  },
+  "goal": "在保持 EGFR 结合活性的前提下去除氯取代并缩短吗啉侧链，保持喹唑啉药效骨架",
+  "grpo": {
+    "iterations": 12,
+    "group_size": 8,
+    "k_edits": 2,
+    "learning_rate": 0.3,
+    "seed": 42
+  }
+}
