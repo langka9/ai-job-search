@@ -1,8 +1,10 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Rongji Ke (柯熔基)
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
+%% Populated by /setup on 2026-07-25. Default CV language is Chinese
+%% (templates/cv/Chinese-resume-template-work); this English moderncv master
+%% is for international / English-language applications.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -18,24 +20,25 @@
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
 
 \usepackage[utf8]{inputenc}
+\usepackage{needspace}
 \usepackage{hyperref}
 \hypersetup{
     colorlinks=true,
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Rongji Ke - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Rongji}{Ke}
+\address{Beijing}{China}{}
+\phone[mobile]{+86 13431708180}
+\email{kerongji999@foxmail.com}
+\extrainfo{\href{https://langka9.github.io/}{Homepage}, \href{https://github.com/langka9}{GitHub}}
 
 \begin{document}
 
@@ -46,7 +49,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{PhD candidate in Artificial Intelligence at North China Electric Power University, with eight first-author papers (IEEE TVCG, Knowledge-Based Systems, ICMLC, ICBBB) spanning generative models, AI for Science, and LLM multi-agent systems. Built SOTA ligand-based virtual screening models (AUC 0.991 on the DUD-E benchmark) and shipped production LLM workflows for document generation and rule checking during industry internships. Combines a full research-cycle track record with hands-on engineering: PyTorch, LangGraph, RAG, prompt engineering, and agentic development with Claude Code. Available for internships from August 2026, in Beijing or remote.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -56,15 +59,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Generative Models}: Diffusion models (latent-space, residual, asynchronous sampling), Mamba/state-space models, normalizing flows, frequency-domain modeling (Fourier neural operators, wavelets), Transformers.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{LLM Systems \& Agents}: LangGraph multi-agent orchestration, RAG retrieval with tiered strategies, prompt engineering (cross-model validation, programmatic pre-checks in prompts), LLM fine-tuning (Qwen-72B).
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{AI for Science}: Ligand-based virtual screening (SMILES + 3D molecular grids, cross-attention fusion), DUD-E benchmark, functional-group interpretability via scoring functions.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Speech \& NLP}: GPTSoVits TTS fine-tuning (voice cloning, emotion prosody), Chinese BERT family (text classification at 99\% accuracy), audio data pipelines.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Engineering}: Python, PyTorch, TypeScript, MySQL, Streamlit; agentic coding with Claude Code under a three-layer knowledge-engineering workflow.
 
 \end{itemize}
 
@@ -77,31 +80,34 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2025.08--2025.12}{AI Application Development Engineer (Intern)}{Shenzhen Index Technology Co.}{Shenzhen, China}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Designed SYS, a requirement-driven design-document generation workflow: multi-turn dialogue guides coarse requirements to mid-granularity, then minimal-system assumptions, orthogonal modularization, business-rule hypotheses, and format cleaning take over automatically.
+    \item Matched solutions from a design knowledge base with a tiered strategy (prompt injection for small KBs, RAG for large ones); cross-model validation suppresses mode collapse; node-level generate-and-verify prevents error accumulation.
+    \item Designed REVER, a tool-plus-LLM rule-checking system: rule quantification, programmatic pre-checks injected into prompts, intermediate format conversion (parameters to JSON, relations to Mermaid) for reliable input of 20k-line files, and radius-based impact analysis for incremental re-checking.
+    \item Developed with Claude Code as the core tool (vibe coding) under a three-layer knowledge-engineering setup: CLAUDE.md conventions, per-task memory records, and a compounded solutions knowledge base.
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2025.02--2025.08}{Research Assistant}{School of Science and Technology, Hong Kong Metropolitan University}{Hong Kong, China}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Built DL-FSG, a target-specific ligand-based virtual screening model (SMILES + 3D molecular grids with cross-attention fusion), reaching SOTA on 102 DUD-E targets (AUC 0.9910, accuracy 0.9894) with the best inference efficiency; first-author paper at ICBBB 2026.
+    \item Designed molecule- and target-level scoring functions that quantify functional-group contributions, enabling interpretable virtual screening (MambaDTI, first author, under review at ESWA).
+    \item Built a LangGraph multi-agent teaching-simulation framework: IQ-modulated learner state transitions, an ADHD attentional-interference model (11 classroom event types, modality-weighted), and a structured three-dimensional JSON knowledge base with sliding-window updates; first-author paper at ICMLC 2026.
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2024.03--2024.08}{Speech Algorithm Intern, AI Product Department}{NetEase Youdao}{Beijing, China}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Fine-tuned GPTSoVits for multi-role English dubbing of short dramas; fixed breaking-accent and flat-emotion issues via secondary fine-tuning on TV-series data, improving perceived voice naturalness by 50\%.
+    \item Raised text classification accuracy to 99\% for a smart-pen product by comparing three Chinese BERT-family models with targeted data cleaning and ablation-driven tuning (1-epoch optimum against dirty-data overfitting).
+    \item Fine-tuned Qwen-72B to generate manim math-animation code (70\% accuracy), shipped as a Streamlit web app; wrote multi-platform resumable multi-threaded download scripts, at least a 2x data-collection speedup.
 \end{itemize}}}
 
 \end{itemize}
@@ -114,14 +120,20 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\item{\cventry{2024.09--2028.06 (expected)}{PhD candidate in Artificial Intelligence}{North China Electric Power University}{Beijing, China}{}{\vspace{1pt}
+Research focus: generative models for image inpainting (diffusion, Mamba/SSM, normalizing flows, frequency-domain modeling); LangGraph multi-agent simulation.
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2021.09--2024.06}{MSc in Applied Statistics}{Beijing University of Civil Engineering and Architecture}{Beijing, China}{}{\vspace{1pt}
+Research focus: deep-learning image inpainting (the AFNN / PINet / LHNet line). Coursework: deep learning, machine learning, statistical software and data analysis.
+}}
+
+\vspace{3pt}
+
+\item{\cventry{2017.09--2021.06}{BSc in Electrical Engineering and Automation}{Guangdong Ocean University}{Zhanjiang, China}{}{\vspace{1pt}
+GPA 3.38; top 5\% of the cohort for three consecutive years.
 }}
 
 \end{itemize}
@@ -133,27 +145,34 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
+\item Chinese (native), English (CET-6, working proficiency; papers written in English).
 \end{itemize}
 
 % ============================================================
-%     PUBLICATIONS (optional)
+%     PUBLICATIONS (selected)
 % ============================================================
 
 \section{Publications}
 \vspace{1pt}
 \begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
+\item \textbf{R. Ke}, D. Chen, H. Wang, D. D. Wang (2026). SegPainter: user-controllable face inpainting with a Mamba architecture. \emph{IEEE TVCG}. (first author)
+\item \textbf{R. Ke}, D. Chen, H. Wang (2025). TRDM: text-referenced residual diffusion model for text image inpainting. \emph{Knowledge-Based Systems}. (first author)
+\item \textbf{R. Ke}, D. D. Wang (2026). DL-FSG: ligand-based virtual screening via SMILES and 3D molecular grid fusion. \emph{ICBBB 2026}. (first author)
+\item \textbf{R. Ke}, P. Liu, K. S. Lee, D. Chen, D. D. Wang (2026). Multi-agent simulation of ADHD learners with LangGraph. \emph{ICMLC 2026}. (first author)
+\item Four further first-author papers under review (\emph{ESWA}, \emph{IEEE TCSVT}, \emph{IEEE TETCI}, \emph{EAAI}); second-author papers in \emph{JIFS} (2024, published) and \emph{IEEE TMM} (under review). One granted invention patent on large-missing-rate image inpainting (2023).
 \end{itemize}
 
 % ============================================================
-%     HONORS AND AWARDS (optional)
+%     HONORS AND AWARDS
 % ============================================================
 
 \section{Honors and Awards}
 \vspace{1pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item{\textbf{3rd Prize, Outstanding Case Award} -- 5th National Applied Statistics Professional Degree Graduate Case Competition (2022).}
+\item{\textbf{2nd Prize} -- 5th Beijing-Tianjin-Hebei Symposium on Mathematics and Statistics, Graduate Academic Forum (2023).}
+\item{\textbf{National Endeavor Scholarship} -- three times (2018--2020).}
+\item{\textbf{3rd Prize, C/C++ Group B (Guangdong)} -- Lanqiao Cup National Software and IT Talent Competition, twice (2018--2019).}
 \end{itemize}
 
 % ============================================================

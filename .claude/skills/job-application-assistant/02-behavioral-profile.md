@@ -4,51 +4,57 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
+<!-- Populated by /setup on 2026-07-25.来源:本人 /setup 自评(工作风格、理想环境多选问答)+ 工作模式推断(已逐条标注)。无正式测评(PI/DISC/MBTI);若日后做了正式测评,用结果替换本文件的推断内容。 -->
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+柯熔基的行为画像是 **「深度钻研 + 体系化构建」** 型(基于 /setup 自评,非正式测评)。自评四项工作风格全中:深度钻研、结构化体系化、快速迭代验证、多线程推进。工作模式证据支持这一画像:能以「代」为单位持续改进同一研究问题(图像修复 FID 14→7→8 逐代优化),又同时并行博士研究、企业实习与知识管理;动手前先定约束和流程(LLM 工作流「生成-校验」拆分、三层知识工程),用消融实验和对照验证做决策。
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| 深度/专注 | 高 | 能长期聚焦单一难题攻关,容忍长周期不确定(论文从投稿到修改的多轮迭代) *[自评 + 从论文迭代史推断]* |
+| 结构化/体系化 | 高 | 先定义约束、流程、索引再动手;偏好把一次性经验沉淀为可复用体系 *[自评 + 从三层知识工程实践推断]* |
+| 验证驱动 | 高 | 决策靠实验与对照(消融、A/B、确定性 mock),不靠感觉 *[自评 + 从消融实验与可降级 Demo 设计推断]* |
+| 多线程 | 中高 | 能并行推进研究/实习/工具链多条线并守住质量底线 *[自评 + 从 2025 年并行 RA+实习+在审论文推断]* |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **把复杂流程工程化:** 面对依赖人工判断的复杂流程(设计文档编写、规则校验),能拆解为正交小节点并逐节点「生成-校验」,控制误差累积 *[从指数科技 SYS/REVER 工作推断 - review before relying on this]*
+- **研究闭环:** 独立完成 选题→方法设计→实验验证→论文写作 全流程(8 篇一作) *[从发表记录推断]*
+- **诚实的工程兜底:** 倾向「真实但可降级」交付——核心逻辑忠实实现,重依赖自动降级并明示能力边界,所有数字来自实跑 *[从 MolScout Demo 设计推断 - review before relying on this]*
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- 研究+工程混合的团队(企业研究院/AI Lab 尤佳):能做研究发论文,也要求系统落地 *[自评]*
+- 有前沿问题、允许从 0 到 1 搭建并快速迭代验证 *[自评]*
+- 工作流清晰、知识管理有体系(CLAUDE.md 约束/文档驱动)的团队 *[从知识工程实践推断]*
+- 北京或远程;实习节奏需兼容博士学业(在审论文周期) *[自评约束]*
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **超大规模生产系统经验有限:** 目前以研究代码与 LLM 工作流为主,MLOps/分布式训练/高并发生产系统经验相对少——表述为「研究代码功底扎实,工程化能力经三段实习快速补齐,正在向生产级规模延伸」
+- **英语口语未经实战检验:** 读写工作水平(CET-6,论文英文写作),口语交流经验少——表述为「英文论文写作为主,口语在主动加强」
+- **团队角色以独立贡献者为主:** 实习与科研多为独立负责模块,正式带团队经验少——表述为「独立交付能力强,在多智能体/多服务协调中锻炼了协作设计能力」
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- 「前沿研究 / 技术探索 / 论文复现 / 有发表机会」(研究闭环与深度钻研匹配)
+- 「从 0 到 1 / 独立负责 / owner」(独立交付与多线程匹配)
+- 「Agent / 多智能体 / LLM 工作流 / RAG」(体系化构建与工程化匹配)
+- 「快速迭代 / 实验驱动 / 消融 / benchmark」(验证驱动匹配)
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- 「重复性维护 / 存量系统维护为主」(与深度钻研、0→1 偏好冲突)
+- 「强层级汇报 / 严格流程审批」(与独立负责、快速迭代偏好摩擦)
+- 「驻场 / 出差比例高 / 轮班」(与北京+远程硬约束冲突)
+- 「996 / 大小周 / 冲刺文化」(deal-breaker 级冲突,见 CLAUDE.md)
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- 适合:目标导向 + 高自主权的管理——给定问题和边界,自己设计路径并定期同步 *[从独立负责模块的实习形态推断]*
+- 适合:导师型/研究型 leader,能讨论方法细节、尊重实验证据 *[从与导师合作发表的模式推断]*
+- 不适合:微观管理、每日站会式进度压榨、以工时而非产出论贡献 *[从自评风格反推 - review before relying on this]*
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** 用「体系化」和「验证驱动」做差异化叙事——不写「我热爱 AI」,写「我把依赖人工的 X 流程拆成了可校验的 N 个节点」
+- **CV:** 强调研究闭环证据(一作 8 篇)与工程化证据(SYS/REVER、可降级 Demo),技能栏保持可验证
+- **Interviews:** STAR 首选 SYS/REVER(工程化+独立负责)、DL-FSG(研究闭环+SOTA)、ADHD(多智能体+跨领域);见 07-interview-prep.md 的 STAR 候选 stub
+- **Don't overstate:** 不声称生产级 MLOps/分布式训练经验;不声称英语口语流利;不把团队协作包装成正式管理经验;指数科技工作内容严守保密口径(只说方法与技术栈)

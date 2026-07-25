@@ -1,10 +1,9 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for 柯熔基 (Rongji Ke)
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+<!-- Profile populated by /setup on 2026-07-25 (Path A: documents folder) -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for 柯熔基 (Rongji Ke), helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,67 +15,93 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **Name:** 柯熔基 (Rongji Ke)
+- **Location:** Beijing, China (北京优先,远程可接受;博士在读期间不支持 relocation)
+- **Languages:** Chinese (native), English (CET-6, working proficiency)
+- **CV language:** 中文 (Chinese) <!-- 国内岗位默认中文简历(Chinese-resume-template-work);外企/英文岗位再出英文版 -->
+- **Contact:** 13431708180 · kerongji999@foxmail.com · 个人主页 https://langka9.github.io/
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** 华北电力大学人工智能博士在读(2024.09-2028.06 预计),在读找实习,2026 年 8 月可到岗;中共党员
+- **LinkedIn headline:** 无 LinkedIn 账号;个人定位语:"AI 博士在读 · 一作论文 8 篇(TVCG/KBS/ICMLC/ICBBB)· AI4S × 生成模型 × LLM 智能体"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **PhD candidate in Artificial Intelligence (人工智能)** (2024.09-2028.06 expected) - 华北电力大学 (North China Electric Power University), 控制与计算机工程学院
+  - Research focus: 生成模型与图像修复(扩散模型、Mamba/状态空间模型、Normalizing Flow、频域建模);LangGraph 多智能体仿真
+  - Topics: 现代数学基础
+- **MSc in Applied Statistics (应用统计)** (2021.09-2024.06) - 北京建筑大学 (Beijing University of Civil Engineering and Architecture)
+  - Research focus: 深度学习图像修复(AFNN / PINet / LHNet 系列,导师 Hengyou Wang)
+  - Topics: 深度学习、机器学习、统计软件与数据分析
+- **BSc in Electrical Engineering and Automation (电气工程及其自动化)** (2017.09-2021.06) - 广东海洋大学 (Guangdong Ocean University)
+  - GPA 3.38,综合成绩连续三年专业前 5%
+  - Topics: C 语言程序设计、数据库设计、微机原理与单片机接口技术
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **AI 应用开发工程师(实习)** (2025.08 - 2025.12) - **深圳指数科技有限公司** (Shenzhen)
+  - SYS 设计方案系统:设计需求驱动的设计文档生成工作流——多轮对话引导需求粒度由粗至中,经最小系统假设、正交模块化、业务规则假设与格式清洗,按知识库规模分级匹配方案(小库 Prompt 注入 / 大库 RAG 检索),跨模型交叉校验抑制模式坍塌,小节点「生成-校验」避免误差累积
+  - REVER 规则校验系统:工具与大模型协同——规则细化量化、工具初检+按组 LLM 复查、程序化预检并将预检代码注入 Prompt 提升鲁棒性、中间格式转换(参数→JSON、连接关系→Mermaid)支撑两万行级文件可靠输入、辐射式影响分析实现增量重检
+  - 以 Claude Code 为核心开发工具的 Vibe Coding 三层知识工程:CLAUDE.md 约定约束 → memory/ 按任务记录代码逻辑(INDEX.md 索引)→ /ce-compound 沉淀 docs/solutions 知识库
+- **科研助理** (2025.02 - 2025.08) - **香港都会大学 科技学院** (Hong Kong)
+  - AI4S 药物虚拟筛选(ICBBB 2026,一作):Target-specific 深度学习模型对 102 种蛋白靶点做活性预测,DUD-E 基准 SOTA(AUC 0.991)
+  - 设计分子/靶点双层级评分函数,量化各官能团对预测的影响,实现可解释虚拟筛选
+  - 多智能体教学仿真(ICMLC 2026,一作):基于 LangGraph 构建仿真框架,IQ 调制学习者状态转移 + ADHD 注意力干扰模型(11 类课堂干扰事件按模态加权量化),「掌握度×Bloom×置信度」三维 JSON 知识库滑动窗口更新
+- **语音算法实习生(人工智能产品部)** (2024.03 - 2024.08) - **网易有道** (Beijing)
+  - 微调 GPTSoVits 合成多角色英文音色,解决破音与情绪表达问题,音色自然度主观提升 50%;优化多平台数据处理/采集脚本,项目效率提升至少 2 倍
+  - 微调 BERT 系列模型,经数据清洗与消融实验将文本分类准确率提至 99%;微调 Qwen-72B 生成 manim 解题动画代码(准确率 70%),Streamlit 网页化落地
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python、PyTorch;生成模型(扩散模型、Mamba/状态空间模型、Normalizing Flow、频域建模、Transformer);LLM 工作流编排(LangGraph 多智能体、RAG 检索、跨模型交叉校验、Prompt 工程);AI4S 分子建模(SMILES+3D 网格双表示、交叉注意力融合、DUD-E 基准)
+- **Secondary:** TypeScript;TTS(GPTSoVits 微调、音频降噪/切分);NLP(BERT 系列对比微调、Qwen-72B 微调);Streamlit 快速产品化;MySQL;数据工程(多线程/断点续传采集脚本)
+- **Domain:** 图像修复与生成、药物虚拟筛选、多智能体教学仿真、语音合成与文本分类
+- **Software:** Claude Code(Vibe Coding 核心开发工具,三层知识工程)、Git、LaTeX、Excel
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **英语 CET-6**
+- **全国计算机二级(C 语言)**
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+累计发表/在审论文 10 篇,其中第一作者 8 篇:
+- **Rongji Ke** et al. (2025). TRDM: 文本参照残差扩散模型(历史档案文字修复). *Knowledge-Based Systems*. (一作)
+- **Rongji Ke** et al. (2026). SegPainter: Mamba 架构的用户可控人脸修复. *IEEE Transactions on Visualization and Computer Graphics (TVCG)*. (一作)
+- **Rongji Ke** et al. (2026). 基于 LangGraph 的 ADHD 学习者多智能体教学仿真框架. *International Conference on Machine Learning and Cybernetics (ICMLC 2026)*. (一作)
+- **Rongji Ke**, Debby D. Wang (2026). DL-FSG: 配体驱动的药物虚拟筛选(SMILES+3D 网格交叉注意力融合,DUD-E SOTA). *ICBBB 2026*. (一作)
+- 一作在审: MambaDTI (*Expert Systems with Applications*)、ShiftFlow (*IEEE TCSVT*)、LHNet (*IEEE TETCI*)、TSAD (*EAAI*)
+- 二作: AFNN (*International Journal of Fuzzy Systems*, 2024 已发表)、PINet (*IEEE TMM*, 在审)
+- 授权发明专利:《基于深度学习的大缺失率图像修复方法、装置和存储介质》(2023.10,对应 AFNN 工作)
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- 第五届全国应用统计专业学位研究生案例大赛 优秀案例奖三等奖 (2022.10,与柯常烁,指导教师何黎黎,证书编号 2022B3-081)
+- 第五届京津冀数学与统计学研讨会暨研究生学术论坛 二等奖 (2023.07)
+- 国家励志奖学金 ×3 (2018-2020)
+- 蓝桥杯全国软件和信息技术专业人才大赛 广东赛区 C/C++ 大学B组 三等奖 ×2 (2018-2019)
+- 校级奖学金与荣誉多项(广东海洋大学优秀学生一/二等奖学金、三好学生;北京建筑大学新生奖学金二等奖、学业奖学金二/三等奖)
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+<!-- 来源:2026-07-25 /setup 自评 + 工作模式推断(详见 02-behavioral-profile.md) -->
+- **深度钻研** - 能长期专注单一难题持续攻关(图像修复系列:小波解空间 FID 14→7、PDE 扩散 FID 14→8 逐代改进)
+- **结构化体系化** - 先定约束与流程再动手:LLM 工作流按「生成-校验」小节点拆分控制误差累积;自建三层知识工程管理 AI 协作开发
+- **快速迭代验证** - 消融实验驱动决策(过拟合分析→1 epoch 最优);Demo 设计「真实但可降级」,任何环境一键复现
+- **多线程推进** - 博士研究、企业实习、知识管理与开源并行推进且守住质量
+- **Strengths:** 研究闭环能力(选题→方法→实验→写作)、把复杂人工流程工程化为可控 LLM 工作流、跨领域迁移(电气→统计→AI→AI4S)
+- **Growth areas:** 超大规模生产系统经验(MLOps/分布式训练)相对有限,以研究代码与 LLM 工作流为主,正通过实习补齐;英语口语交流待实战检验(读写强,CET-6)
+- **Thrives in:** 研究+工程混合的团队(企业研究院/AI Lab 尤佳):有前沿问题、允许从 0 到 1 搭建并快速验证、成果可沉淀(论文/系统/代表作)
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- 跟进前沿研究并复现改进(扩散模型、Mamba/SSM、Normalizing Flow 等生成模型)
+- 用 AI 加速科学发现(AI4S:药物虚拟筛选、分子建模)
+- Agent/多智能体系统设计与真实业务落地
+- 从 0 到 1 搭建可用的产品/Demo 并快速迭代验证
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- AI4S / 科学智能: 深势科技(已投「追光计划」二期)、晶泰科技、百图生科、英矽智能等
+- 大模型与 Agent 应用: 互联网/AI 公司的大模型算法与 Agent 团队
+- 生成模型 / AIGC: 图像视频生成、内容创作工具方向的算法团队
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- 996 / 强制加班文化的团队
+- 需要频繁出差或长期驻场的岗位
+- 与 AI 无关的岗位(纯运维/测试等)
+- 纯业务 CRUD、无算法含量的岗位
+- (Location 门槛) 博士在读期间仅接受北京或远程岗位;不支持 relocation
 
 ## Environment
 

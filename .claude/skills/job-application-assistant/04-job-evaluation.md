@@ -30,6 +30,8 @@ If the candidate's permit also constrains *hours* or *start date* (a student vis
 
 A role that fails this gate is not scored and not drafted. Everything below applies only to roles that pass it.
 
+**Candidate context (recorded by /setup 2026-07-25):** 中国公民,主投国内岗位——国内岗位的 eligibility 默认通过,无需逐岗核查。港澳及海外岗位需单独确认签证/许可;涉及国家安全审查或户籍/档案特殊要求的岗位(部分国企、涉密单位)按上表逐条核对。候选人另有一项 timing 约束:博士在读(2028.06 预计毕业),全职岗位最早 2028 届校招;当前阶段仅投实习。
+
 ## Scoring Dimensions
 
 Evaluate each job posting against these five dimensions:
@@ -44,9 +46,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** 生成模型(扩散模型、Mamba/SSM、Normalizing Flow、频域建模、Transformer)、图像修复与条件图像生成、AI4S 药物虚拟筛选(分子表示 SMILES+3D 网格、交叉注意力、DUD-E 基准、可解释性)、LLM 工作流编排(LangGraph 多智能体、RAG、Prompt 工程、跨模型交叉校验、大模型微调)、Python/PyTorch 研究代码
+**Moderate match areas:** TTS 语音合成(GPTSoVits)、NLP 文本分类(BERT 系列)、TypeScript 全栈/微服务、数据工程采集脚本、Streamlit 快速产品化、MySQL、统计建模(XGBoost、特征选择、假设检验)
+**Weak match areas:** 生产级 MLOps 与分布式训练、C++/Java 工程栈、推荐系统/广告算法、移动端与前端框架深水区、机器人/自动驾驶感知(无经验)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -58,9 +60,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** AI4S 药物发现(一作 SOTA + 港都会 RA)、生成模型/图像修复研究(一作论文 8 篇)、LLM 工作流与 Agent 开发(指数科技 SYS/REVER 企业实习)、语音与 NLP 算法(网易实习)
+**Moderate:** 通用算法工程师、数据科学/数据分析(应用统计硕士)、研究助理/科研合作
+**Entry-level:** AI 产品经理(技术背景可迁移)、量化研究(统计背景相邻)
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -91,19 +93,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- 短期(在读期间):AI4S 算法实习(药物/材料方向)——把一作论文方法转化为真实业务价值,追光计划类项目为标杆
+- 中期:LLM/Agent 系统设计与落地经验持续累积,形成「研究+工程」双轨代表作
+- 长期(2028 届校招方向):AI4S / 生成模型 / LLM 应用方向的算法岗,研究+工程混合团队(企业研究院/AI Lab 尤佳)
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: 前沿研究复现与改进、Agent/多智能体系统落地、AI4S(药物筛选/分子建模)、从 0 到 1 搭建产品或 Demo、消融实验与基准验证
+- Tasks that drain: 重复性业务 CRUD、纯维护无新开发、频繁出差驻场、996 式工时堆砌
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: 博士在读有奖助,实习薪资非首要决策因素;方向匹配度与成长空间优先
+- **Flexibility**: 北京或远程(硬约束,在读期间不支持 relocation);2026 年 8 月可到岗;实习节奏需兼容博士学业与在审论文修改周期
+- **Professional development**: 优先有发表/开源/代表作沉淀空间的团队;期望实习产出可转化为论文、系统或可展示成果
 
 ### 6. Salary Benchmark (Optional)
 

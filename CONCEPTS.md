@@ -13,6 +13,9 @@ A problem-centered, cross-task reusable knowledge entry in `docs/solutions/` doc
 ### Job Conda Environment
 The `job` conda environment containing all Python dependencies required by this repo's tools (scrapers, `/pdf-converter`, etc.). Must be activated before running any Python command in the project.
 
+### Three-Layer Knowledge Engineering (三层知识工程)
+The umbrella practice combining three layers so agentic coding with Claude Code stays consistent across sessions: CLAUDE.md conventions (constraints, workflows, rules), per-task Code-Logic Records in `memory/`, and compounded Engineering Experience Records in `docs/solutions/`. Also used verbatim in the candidate's CVs, cover letters, and interview answers as the name of this system — keep the term and its three layers intact when drafting application materials.
+
 ## Directory Structure & Templates
 
 ### documents/ Subdirectory Purposes

@@ -128,12 +128,15 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+<!-- Populated by /setup on 2026-07-25.事实来源均为 01-candidate-profile.md;按岗位语言默认中文(CV language: 中文),英文岗位另行翻译。 -->
+**For AI4S 算法(药物发现/科学计算) roles:**
+> 华北电力大学人工智能博士在读,以第一作者在 ICBBB 2026 发表药物虚拟筛选模型 DL-FSG(SMILES + 3D 分子网格双表示、交叉注意力融合,DUD-E 102 个靶点 AUC 0.991 达 SOTA),一作在审 MambaDTI(ESWA,Mamba 两步融合 + 官能团级可解释性)。具备从分子建模、模型设计到基准实验的完整研究闭环,并以 LangGraph 多智能体仿真(ICMLC 2026 一作)与 LLM 工作流实战连接 AI4S 工程落地。
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For 生成模型 / 计算机视觉算法 roles:**
+> 人工智能博士在读,研究主线为生成模型与图像修复:以第一作者在 IEEE TVCG(2026)与 Knowledge-Based Systems(2025)发表论文,方法覆盖扩散模型、Mamba/状态空间模型、Normalizing Flow 与频域建模,持授权发明专利 1 项,另有 4 篇一作论文在审(TCSVT/TETCI/EAAI 等)。擅长从数学结构(小波、PDE、流)出发设计可解释的生成架构,PyTorch 研究代码功底扎实。
+
+**For LLM 应用 / AI Agent roles:**
+> 人工智能博士在读,兼具 LLM 智能体研究与工程落地:一作发表基于 LangGraph 的多智能体教学仿真框架(ICMLC 2026);在深圳指数科技独立设计 SYS 设计文档生成与 REVER 规则校验两条 LLM 工作流(知识库分级检索、跨模型交叉校验、程序化预检混合、辐射式增量重检),全程以 Claude Code 三层知识工程(CLAUDE.md → memory/ → docs/solutions)驱动 Vibe Coding 开发。
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
