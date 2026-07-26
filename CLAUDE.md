@@ -92,7 +92,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - 从 0 到 1 搭建可用的产品/Demo 并快速迭代验证
 
 ### Target Sectors
-- AI4S / 科学智能: 深势科技(已投「追光计划」二期)、晶泰科技、百图生科、英矽智能等
+- AI4S / 科学智能: 深势科技(「追光计划」二期:材料已备齐,计划 2026-07-26 飞书问卷投递)、晶泰科技、百图生科、英矽智能等
 - 大模型与 Agent 应用: 互联网/AI 公司的大模型算法与 Agent 团队
 - 生成模型 / AIGC: 图像视频生成、内容创作工具方向的算法团队
 

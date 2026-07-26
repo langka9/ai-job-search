@@ -1,0 +1,2 @@
+1. confidence = round(0.5 * top + 0.3 * evidence + 0.2 * coverage, 3)。top 是最高的 binding_probability，evidence 就是看 MambaDTI 里的评分函数，如果是 TypeI，就是 1，如果是 TypeII 就是 0.6。coverage 就是看现在的蛋白质是不是已知的，已知的为 1，未知的为 0.5。预测强度（top 概率）× 证据⼀致性（可解释性是否⽀持）× 靶点覆盖度（是否在已验证范围）
+2. 在实际的前沿模型训练中（如 DeepSeek-R1），通常是混合范式：SFT (打底) -> RLVR (练逻辑内功) -> SFT (规范化输出格式) -> DPO/RLHF (安全与偏好对齐)。

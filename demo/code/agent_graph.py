@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """MolScout LangGraph 工作流定义。
 
-状态图（与申请人 ICMLC 2026 多智能体仿真框架同源的图计算范式）：
+状态图：
 
     parse_task → retrieve → predict → interpret → confidence_gate
                                                        │        │

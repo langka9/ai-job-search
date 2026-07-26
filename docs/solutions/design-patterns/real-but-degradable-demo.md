@@ -62,3 +62,4 @@ def check_validity(smiles):
 
 - [memory/2026-07-23-dp-application-package.md](../../../memory/2026-07-23-dp-application-package.md) — 模式首次应用（筛选轨道）
 - [memory/2026-07-24-molscout-rlvr-upgrade.md](../../../memory/2026-07-24-molscout-rlvr-upgrade.md) — 模式第二次应用（RLVR 优化轨道）
+- [docs/solutions/best-practices/ai-built-demo-tutorial-mastery.md](../best-practices/ai-built-demo-tutorial-mastery.md) — 内化侧姊妹篇：demo 建成后的评审前教程化复盘（实跑对账 / 真值脚本 / teach-back / 蓝军自曝）

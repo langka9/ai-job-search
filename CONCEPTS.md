@@ -15,6 +15,12 @@ The `job` conda environment containing all Python dependencies required by this 
 
 ### Three-Layer Knowledge Engineering (三层知识工程)
 The umbrella practice combining three layers so agentic coding with Claude Code stays consistent across sessions: CLAUDE.md conventions (constraints, workflows, rules), per-task Code-Logic Records in `memory/`, and compounded Engineering Experience Records in `docs/solutions/`. Also used verbatim in the candidate's CVs, cover letters, and interview answers as the name of this system — keep the term and its three layers intact when drafting application materials.
+*Avoid:* 三层协作框架 (loose variant that circulated in CV/homepage bullet text; the canonical name is 三层知识工程)
+
+### Tutorial-Driven Internalization (教程化复盘法)
+A pre-review mastery practice for AI-co-built artifacts: before an interview, defense, or review that may include live code walkthrough, the owner writes themselves a tutorial of the artifact and treats finishing it as the mastery gate. Complements the recording practices (Code-Logic Record and Engineering Experience Record), which preserve what changed — this practice converts an artifact into personally explainable, derivable knowledge.
+
+Its discipline: every quoted number is re-run and reconciled against archived outputs before writing; chapters anchor claims to exact code locations and carry interview-drill boxes plus self-check items; core algorithms get hand-calculation examples whose ground truth comes from a throwaway script that re-runs the real trainer with the same seed (never constructed data); mastery is accepted only via teach-back, where wrong answers are met with full data plus error-pattern hints for self-diagnosis rather than the answer; and known implementation traps and flaws are documented proactively with fixes, turning self-disclosure into a review asset.
 
 ## Directory Structure & Templates
 

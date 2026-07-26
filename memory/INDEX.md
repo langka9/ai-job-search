@@ -10,3 +10,6 @@
 | 2026-07-24 | ShenzhenIndexTech.md 领域词泛化（电气→业务） | documents/references/internship_work/, docs/solutions/conventions/ | [2026-07-24-shenzhenindextech-domain-generalization.md](2026-07-24-shenzhenindextech-domain-generalization.md) |
 | 2026-07-24 | MolScout 升级为 RLVR 分子优化智能体（proposal+demo+主页） | demo/, documents/postings/, documents/homepage/ | [2026-07-24-molscout-rlvr-upgrade.md](2026-07-24-molscout-rlvr-upgrade.md) |
 | 2026-07-25 | /setup 档案初始化（Path A 全量填充 CLAUDE.md + 技能文件 + 英文母版 CV + 搜索配置） | CLAUDE.md, .claude/skills/, cv/, documents/references/ | [2026-07-25-setup-profile-onboarding.md](2026-07-25-setup-profile-onboarding.md) |
+| 2026-07-25 | .claude/settings.json 保留跟踪但隐藏本地改动（skip-worktree） | git 索引, memory/ | [2026-07-25-gitignore-tracked-settings-json.md](2026-07-25-gitignore-tracked-settings-json.md) |
+| 2026-07-26 | MolScout 全知识点教程 + GRPO 讲透（teach-back）+ /interview 面试备战包 | docs/, documents/applications/, .claude/skills/, demo/ | [2026-07-26-demo-tutorial-interview-prep.md](2026-07-26-demo-tutorial-interview-prep.md) |
+| 2026-07-27 | 简历+主页删除 Vibe Coding 表述（深势 AI4S 简历，linespread 1.16→1.23 收敛） | cv/, documents/homepage/ | [2026-07-27-cv-homepage-remove-vibe-coding.md](2026-07-27-cv-homepage-remove-vibe-coding.md) |
