@@ -1,0 +1,178 @@
+%% HKUST Special Education CV - Rongji Ke
+%% Tailored for: AI-Assisted Special Education & Personalized Intervention
+%% Compile with: lualatex main_en.tex
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\usepackage{needspace}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Rongji Ke - CV - HKUST Special Education},
+    pdfpagemode=FullScreen,
+}
+\usepackage[scale=0.80]{geometry}
+\usepackage{import}
+
+% personal data
+\name{Rongji}{Ke}
+\address{Beijing}{China}{}
+\phone[mobile]{+86 13431708180}
+\email{kerongji999@foxmail.com}
+\extrainfo{\href{https://langka9.github.io/}{Homepage} \textbar{} \href{https://github.com/langka9}{GitHub}}
+
+\begin{document}
+
+\makecvtitle
+
+% ============================================================
+%     PROFILE STATEMENT
+% ============================================================
+
+\vspace{6pt}
+\small{PhD candidate in Artificial Intelligence at North China Electric Power University, with a first-author publication on multi-agent simulation of ADHD learners (ICMLC 2026) that directly addresses the core challenge of AI-assisted special education: multimodal behavioral signal recognition for learning-state identification and personalized intervention strategy optimization. The simulation framework integrates IQ-modulated learner state transitions, an 11-type attentional-interference model with modality-weighted quantification, and a three-dimensional structured knowledge base for adaptive teaching---compressing weeks of real teaching experiments into approximately 3 hours while reproducing the authentic pattern that attentional constraints dominate intellectual capacity. Additional strengths in speech/voice interaction (NetEase Youdao internship), generative computer vision (8 first-author papers in IEEE TVCG, KBS, etc.), and LLM workflow engineering. Available for remote collaboration immediately.}
+
+% ============================================================
+%     CORE COMPETENCIES
+% ============================================================
+
+\section{Core Competencies}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{Multimodal Behavioral Signal Analysis}: IQ-modulated learner state-transition modeling, attentional-interference quantification (11 event types, modality-weighted), real-time learning-state identification.
+
+\item \textbf{Personalized Intervention \& Adaptive Learning}: Three-dimensional structured knowledge base (mastery $\times$ Bloom cognitive level $\times$ confidence), sliding-window incremental update for intervention strategy optimization.
+
+\item \textbf{Multi-Agent Simulation (LangGraph)}: Human-machine collaborative teaching model construction, group simulation (1-on-1 and 1-on-200), long-term effect evaluation with reproducible metrics.
+
+\item \textbf{Computer Vision \& Generative Models}: Diffusion models, Mamba/state-space models, normalizing flows, frequency-domain modeling; 8 first-author papers (IEEE TVCG, KBS, etc.).
+
+\item \textbf{Speech/NLP Processing}: GPTSoVits voice cloning (50\% naturalness improvement), BERT fine-tuning (99\% accuracy), Qwen-72B fine-tuning, voice interaction for assistive technology.
+
+\item \textbf{Engineering}: Python, PyTorch, LangGraph; agentic development with Claude Code.
+
+\end{itemize}
+
+% ============================================================
+%     PROFESSIONAL EXPERIENCE
+% ============================================================
+
+\section{Professional Experience}
+\vspace{3pt}
+\begin{itemize}
+
+% --- Most Relevant: HKMU ---
+\item{\cventry{2025.02--2025.08}{Research Assistant}{School of Science and Technology, Hong Kong Metropolitan University}{Hong Kong, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item \textbf{Multimodal learning-state recognition}: Built a LangGraph multi-agent teaching simulation that uses multimodal behavioral signals (attentional events + response performance) to quantify learner state transitions in real time, identifying cognitive states (mastered / confused / unfamiliar) as decision inputs for personalized intervention.
+    \item \textbf{Personalized intervention optimization}: Designed a mastery $\times$ Bloom $\times$ confidence three-dimensional knowledge base with sliding-window compression, incrementally updating intervention strategies every 3 dialogue rounds; simulation reproduced the authentic finding that attentional constraints dominate intellectual capacity.
+    \item \textbf{Human-machine collaborative teaching}: Framework supports both 1-on-1 and 1-on-200 (resource-limited) classroom configurations, evaluating AI teaching-assistant intervention effects with reproducible metrics---providing a testbed for long-term effect evaluation of assistive teaching systems.
+    \item \textbf{AI4S drug screening} (ICBBB 2026, first author): Built target-specific deep learning models for 102 protein targets with AUC 0.991 on DUD-E benchmark, demonstrating cross-modal feature fusion expertise transferable to multimodal behavioral signal modeling.
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- Speech/Voice: NetEase ---
+\needspace{5\baselineskip}
+\item{\cventry{2024.03--2024.08}{Speech Algorithm Intern, AI Product Department}{NetEase Youdao}{Beijing, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item \textbf{Voice interaction technology}: Fine-tuned GPTSoVits for multi-role English voice synthesis, fixing breaking-accent and flat-emotion issues, improving perceived naturalness by 50\%. Voice interaction is a key modality for multimodal assistive systems---transferable to voice-based adaptive training for dyslexic learners.
+    \item \textbf{NLP \& LLM fine-tuning}: Achieved 99\% text classification accuracy by fine-tuning BERT-family models; fine-tuned Qwen-72B for code generation (70\% accuracy), deployed via Streamlit web app.
+    \item Wrote multi-platform resumable data-collection scripts, achieving at least 2x speedup.
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- Engineering: Index Tech ---
+\needspace{5\baselineskip}
+\item{\cventry{2025.08--2025.12}{AI Application Development Engineer (Intern)}{Shenzhen Index Technology Co.}{Shenzhen, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Designed LLM workflows for document generation and rule checking: multi-turn dialogue, RAG retrieval, cross-model validation, node-level generate-and-verify; developed with Claude Code under a three-layer knowledge-engineering framework.
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     EDUCATION
+% ============================================================
+
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+
+\item{\cventry{2024.09--2028.06 (expected)}{PhD candidate in Artificial Intelligence}{North China Electric Power University}{Beijing, China}{}{\vspace{1pt}
+Research focus: generative models, multi-agent simulation for special education, AI for Science. In progress.
+}}
+
+\vspace{3pt}
+
+\item{\cventry{2021.09--2024.06}{MSc in Applied Statistics}{Beijing University of Civil Engineering and Architecture}{Beijing, China}{}{\vspace{1pt}
+Research focus: deep-learning image inpainting. Coursework: deep learning, machine learning, statistical software and data analysis.
+}}
+
+\vspace{3pt}
+
+\item{\cventry{2017.09--2021.06}{BSc in Electrical Engineering and Automation}{Guangdong Ocean University}{Zhanjiang, China}{}{\vspace{1pt}
+GPA 3.38; top 5\% of the cohort for three consecutive years.
+}}
+
+\end{itemize}
+
+% ============================================================
+%     PUBLICATIONS
+% ============================================================
+
+\section{Publications}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{R. Ke}, P. Liu, K. S. Lee, D. Chen, D. D. Wang (2026). Simulating ADHD learners: a multi-agent framework for evaluating AI teaching assistants. \emph{ICMLC 2026}. (first author)
+\item \textbf{R. Ke}, D. D. Wang (2026). DL-FSG: ligand-based virtual screening via SMILES and 3D molecular grid fusion. \emph{ICBBB 2026}. (first author)
+\item \textbf{R. Ke}, D. Chen, H. Wang, D. D. Wang (2026). SegPainter: user-controllable face inpainting with a Mamba architecture. \emph{IEEE TVCG}. (first author)
+\item \textbf{R. Ke}, D. Chen, H. Wang (2025). TRDM: text-referenced residual diffusion model for text image inpainting. \emph{Knowledge-Based Systems}. (first author)
+\item Four further first-author papers under review (\emph{ESWA}, \emph{IEEE TCSVT}, \emph{IEEE TETCI}, \emph{EAAI}); one granted invention patent (2023).
+\end{itemize}
+
+% ============================================================
+%     HONORS AND AWARDS
+% ============================================================
+
+\section{Honors and Awards}
+\vspace{1pt}
+\begin{itemize}
+\item{\textbf{2nd Prize} -- Beijing-Tianjin-Hebei Graduate Academic Forum on Mathematics and Statistics (2023).}
+\item{\textbf{3rd Prize, Outstanding Case Award} -- National Applied Statistics Case Competition (2022).}
+\item{\textbf{National Endeavor Scholarship} -- three times (2018--2020).}
+\end{itemize}
+
+% ============================================================
+%     LANGUAGES
+% ============================================================
+
+\section{Languages}
+\vspace{1pt}
+\begin{itemize}
+\item Chinese (native), English (CET-6, working proficiency).
+\end{itemize}
+
+% ============================================================
+%     REFERENCES
+% ============================================================
+
+\section{References}
+\vspace{1pt}
+\begin{itemize}
+\item{Available upon request.}
+\end{itemize}
+
+\end{document}

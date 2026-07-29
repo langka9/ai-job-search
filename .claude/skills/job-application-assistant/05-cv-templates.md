@@ -14,7 +14,7 @@ framework_version: 1.3.0
 > - **Compile with:** `xelatex` (not the engine named in the stock guidance below)
 > - **Fonts:** 华文宋体/华文黑体/华文楷体 (macOS system or upload to fonts/); fallback: Noto Serif CJK SC / Noto Sans CJK SC; Western: Times New Roman
 > - **Page limit:** exactly 1 page(s)
-> - **Output file:** unchanged (`cv/main_<company>_<role>.tex`); copy any class/font files the template needs into the output directory, or reference them by relative path
+> - **Output file:** `cv/<company>_<role>/main.tex`; symlinks to `../fonts` and `../assets` are created automatically — do not modify .tex font/asset paths
 <!-- END ACTIVE-TEMPLATE -->
 
 <!-- SETUP: Profile statements and section ordering are personalized by running /setup -->
@@ -23,17 +23,24 @@ framework_version: 1.3.0
 
 All CVs use the moderncv LaTeX package with the "banking" style and "blue" color scheme.
 
-**Output file:** `cv/main_<company>_<role>.tex`
+**Output file:** `cv/<company>_<role>/main.tex`
 **Compile with:** **lualatex** on MiKTeX/TeX Live. pdflatex often fails on modern MiKTeX installs with `fontawesome5` font-expansion errors; lualatex handles the same sources cleanly.
 **Master reference:** `cv/main_example.tex` (comprehensive CV with all competencies, experience, and achievements - use as source when building targeted CVs)
 
 ### Compile command
 
 ```bash
-cd cv && lualatex -interaction=nonstopmode main_<company>_<role>.tex
+cd cv/<company>_<role> && lualatex -interaction=nonstopmode main.tex
 ```
 
-Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. Any page count other than 2 is a failure that must be fixed before presenting to the user.
+**Symlink setup:** Before compiling, ensure symlinks to shared resources exist in the subdirectory:
+```bash
+# Auto-created by /apply. Manual creation if needed:
+New-Item -ItemType SymbolicLink -Path "cv/<company>_<role>/fonts" -Target "<absolute-path-to-cv/fonts>"
+New-Item -ItemType SymbolicLink -Path "cv/<company>_<role>/assets" -Target "<absolute-path-to-cv/assets>"
+```
+
+Expected output: `Output written on main.pdf (2 pages, ...)`. Any page count other than 2 is a failure that must be fixed before presenting to the user.
 
 ## Document Structure
 

@@ -8,17 +8,24 @@ framework_version: 1.0.1
 
 Cover letters use a custom LaTeX document class (`cover.cls`) with Lato/Raleway fonts.
 
-**Output file:** `cover_letters/cover_<company>_<role>.tex`
+**Output file:** `cover_letters/<company>_<role>/cover.tex`
 **Compile with:** XeLaTeX (cover.cls requires fontspec)
-**Font directory:** `cover_letters/OpenFonts/fonts/`
+**Font directory:** `cover_letters/OpenFonts/fonts/` (accessed via symlink from subdirectory)
 
 ### Compile command
 
 ```bash
-cd cover_letters && xelatex -interaction=nonstopmode cover_<company>_<role>.tex
+cd cover_letters/<company>_<role> && xelatex -interaction=nonstopmode cover.tex
 ```
 
-Expected output: `Output written on cover_<company>_<role>.pdf (1 page, ...)`. Any page count other than 1 is a failure that must be fixed before presenting to the user.
+**Symlink setup:** Before compiling, ensure symlinks to shared resources exist in the subdirectory:
+```bash
+# Auto-created by /apply. Manual creation if needed:
+New-Item -ItemType SymbolicLink -Path "cover_letters/<company>_<role>/cover.cls" -Target "<absolute-path-to-cover_letters/cover.cls>"
+New-Item -ItemType SymbolicLink -Path "cover_letters/<company>_<role>/OpenFonts" -Target "<absolute-path-to-cover_letters/OpenFonts>"
+```
+
+Expected output: `Output written on cover.pdf (1 page, ...)`. Any page count other than 1 is a failure that must be fixed before presenting to the user.
 
 ## Compile-and-Inspect Loop (MANDATORY)
 

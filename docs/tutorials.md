@@ -1,8 +1,8 @@
 # MolScout 完全教程：从每一行代码到面试走查
 
 > 读者：柯熔基 ｜ 目标岗位：DP Technology（深势科技）追光计划二期 · 智能体赋能科学发现
-> 对象：`demo/`（MolScout —— 基于可验证奖励的分子优化智能体）
-> 撰写日期：2026-07-25 ｜ 本教程全部数字均来自 `demo/data/*.json` 实跑或撰写时的当场重跑（命令随文给出），未跑不写。
+> 对象：`demo/dp_technology_ai4s/`（MolScout —— 基于可验证奖励的分子优化智能体）
+> 撰写日期：2026-07-25 ｜ 本教程全部数字均来自 `demo/dp_technology_ai4s/data/*.json` 实跑或撰写时的当场重跑（命令随文给出），未跑不写。
 
 ---
 
@@ -16,12 +16,12 @@ MolScout 是你与 Claude Code 共建的（简历上写的就是"以 Claude Code
 
 - 每章末尾有「自测勾选」，**不看资料能讲清才打勾**；第 12 章有总清单和现场走查动线。
 - GRPO 是 demo 的灵魂考点（你自己点名要搞清楚），教程给它三个位置：第 6 章（RL 前置）、第 7 章（原理推导）、第 8 章（真实数据手算实战）+ 附录 A（手算练习册）。验收标准：**能白板推导、能手算一轮更新、能 2 分钟脱稿口述**。
-- 数字红线：本教程引用的每个数字都可复算——要么在 `demo/data/*.json` 里，要么给出了重跑命令。引用预测数值时带"（mock 推理）"限定；**DUD-E 102 靶点 AUC 0.99 是真实论文结果**（ICBBB 2026），两者永不混写。
+- 数字红线：本教程引用的每个数字都可复算——要么在 `demo/dp_technology_ai4s/data/*.json` 里，要么给出了重跑命令。引用预测数值时带"（mock 推理）"限定；**DUD-E 102 靶点 AUC 0.99 是真实论文结果**（ICBBB 2026），两者永不混写。
 
 ### 0.3 Demo 文件地图
 
 ```
-demo/
+demo/dp_technology_ai4s/
 ├── proposal.md            # ≤500 字项目提议（价值主张的唯一权威表述）
 ├── README.md              # Demo 说明（七章，投递物的门面）
 ├── code/
@@ -836,7 +836,7 @@ return ns["verify"]
 
 | 步 | 打开 | 30 秒说辞 | 主动深挖点 | 最可能被打断的问题 |
 |---|---|---|---|---|
-| 1 | `demo/README.md` | 定位与双轨道价值 | 价值主张三条各有代码证据 | "哪些是真的哪些 mock？"→ provenance |
+| 1 | `demo/dp_technology_ai4s/README.md` | 定位与双轨道价值 | 价值主张三条各有代码证据 | "哪些是真的哪些 mock？"→ provenance |
 | 2 | `proposal.md` | ≤500 字的目标/价值/可行性 | 主线 = "可控可评估可迭代"的实现 | "风险是什么？"→ 化学覆盖度 |
 | 3 | `run_demo.py` | 入口组装 + 降级切换 | ImportError 才降级，API 变更会显式报错 | "为什么不 catch 更宽？"→ 诚实设计 |
 | 4 | `agent_graph.py` | 状态图与条件边 | retry 预算语义；死循环反例 | "为什么用 LangGraph？"→ 5.4 表 |
@@ -868,7 +868,7 @@ return ns["verify"]
 
 ```bash
 source /d/Software/anaconda3/etc/profile.d/conda.sh && conda activate job
-cd demo/code
+cd demo/dp_technology_ai4s/code
 python run_demo.py --target egfr --molecules ../data/sample_molecules.csv \
     --goal "筛选 EGFR 潜在抑制剂"          # 对照 ../data/sample_output.json
 python run_rlvr_demo.py --task ../data/optimization_task.json \

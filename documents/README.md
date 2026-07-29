@@ -111,7 +111,22 @@ Organized into subdirectories by domain: `agent_work/`, `biotech_work/`, `image_
 
 A drop folder for raw job posting text when Claude can't fetch a page directly (bot-blocked ATS platforms like Lever, Greenhouse behind Cloudflare, JS-heavy SPAs that return empty content, etc.). You open the posting yourself and paste the full text into a `.txt` file here.
 
-**Naming:** `<Company> - <Job Title>.txt`, e.g. `RYZ Labs - Front End Engineer - React.js.txt`. Content is the full posting text, pasted as-is. Including the company keeps the drop folder collision-free when two postings share a title, and gives `/apply` the company name for free.
+**Organization:** Per-job subdirectories, matching the pattern used in `cv/`, `cover_letters/`, and `demo/`:
+
+```
+postings/
+├── dp_technology_ai4s/
+│   ├── DP Technology - AI Agent.txt
+│   ├── DP Technology - AI Agent.pdf
+│   └── arxiv.2512.20469.pdf    # reference papers for this role
+├── bytedance_llm_agent/
+│   └── ByteDance - LLM Agent Engineer.txt
+└── .gitkeep
+```
+
+**Subfolder naming:** `<company>_<role>` — lowercase, underscores for spaces, same convention as `documents/applications/`.
+
+**Within each subfolder:** `<Company> - <Job Title>.txt` (and optional `.pdf`/`.md` conversions). Including the company keeps files collision-free, and reference papers related to the role can live alongside the posting.
 
 **Workflow:** Drop the file, then tell Claude in the conversation — it isn't watched automatically. Once a posting has been evaluated or applied to, it can be deleted from here or left as a record; it's a scratch inbox, not an archive (use `applications/<company>_<role>/job_posting.md` for that once you actually apply).
 
@@ -123,7 +138,7 @@ A drop folder for raw job posting text when Claude can't fetch a page directly (
 
 A record of past job applications. Each subfolder is one application.
 
-You can maintain these folders by hand, or let the **`/outcome`** command do it: it records progress updates and final results conversationally, archives the submitted drafts and the posting text, keeps `outcome.md` in the format below, and updates `job_search_tracker.csv` in the same step.
+You can maintain these folders by hand, or let the **`/outcome`** command do it: it records progress updates and final results conversationally, archives the submitted drafts and the posting text, keeps `outcome.md` in the format below, and updates `tracker/job_search_tracker.csv` in the same step.
 
 **Subfolder naming:** `<company>_<role>` — lowercase, underscores for spaces.
 

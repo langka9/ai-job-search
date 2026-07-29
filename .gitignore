@@ -56,12 +56,16 @@ skills-lock.json
 # The negations stay .tex-only - the stock example files are always LaTeX,
 # and a wildcard negation (!cv/main_example.*) would also re-include build
 # artifacts like main_example.pdf/.aux.
-cv/main_*.*
+cv/*/main.*
 !cv/main_example.tex
+cv/*/fonts
+cv/*/assets
 cv/*.txt
-cover_letters/cover_*.*
-cover_letters/Cover_*.*
+cover_letters/*/cover.*
+cover_letters/*/Cover.*
 !cover_letters/cover_example.tex
+cover_letters/*/cover.cls
+cover_letters/*/OpenFonts
 
 # documents/ subfolder contents are personal — only README and folder structure are tracked
 documents/cv/**
@@ -76,7 +80,7 @@ documents/interview/**
 !documents/**/.gitkeep
 
 # Personal job search tracking
-job_search_tracker.csv
+tracker/
 
 # Gmail sync state (message IDs, subjects - personal data)
 gmail_sync/

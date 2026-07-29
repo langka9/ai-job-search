@@ -5,7 +5,7 @@ framework_version: 1.0.0
 # Candidate Profile
 
 <!-- Populated by /setup on 2026-07-25 (Path A: documents folder) -->
-<!-- Sources: documents/cv/old_resume.md, documents/references/*_work summaries, cv/main_DP_Technology_AI4S.tex (user-verified), memory/2026-07-23-dp-application-package.md (作者顺序用户两次口头确认) -->
+<!-- Sources: documents/cv/old_resume.md, documents/references/*_work summaries, cv/dp_technology_ai4s/main.tex (user-verified), memory/2026-07-23-dp-application-package.md (作者顺序用户两次口头确认) -->
 
 ## Identity
 - **Name:** 柯熔基 (Rongji Ke)

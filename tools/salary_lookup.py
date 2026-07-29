@@ -6,15 +6,15 @@ Looks up company salary data from a user-provided dataset.
 Supports any salary data source — union statistics, Glassdoor exports,
 manually collected benchmarks, etc.
 
-This tool requires a data file (salary_data.json) that you create
+This tool requires a data file (tools/salary_data.json) that you create
 from your own salary data. See tools/README_SALARY_TOOL.md for
 instructions on the expected format and how to convert from Excel.
 
-Usage:
-    python salary_lookup.py "Company Name"
-    python salary_lookup.py "Company Name" --city "København"
-    python salary_lookup.py "Company Name" --json
-    python salary_lookup.py --list-all
+Usage (from the repo root):
+    python tools/salary_lookup.py "Company Name"
+    python tools/salary_lookup.py "Company Name" --city "København"
+    python tools/salary_lookup.py "Company Name" --json
+    python tools/salary_lookup.py --list-all
 """
 
 import json

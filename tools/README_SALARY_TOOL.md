@@ -2,13 +2,13 @@
 
 ## What is this?
 
-The salary lookup tool (`salary_lookup.py`) lets you benchmark company salaries against a baseline from your own data. It's used during the `/apply` workflow to show how a company's compensation compares to market rates.
+The salary lookup tool (`tools/salary_lookup.py`) lets you benchmark company salaries against a baseline from your own data. It's used during the `/apply` workflow to show how a company's compensation compares to market rates.
 
 **This tool is optional.** If you don't have salary data, the salary step is simply skipped during `/apply`.
 
 ## How it works
 
-The tool reads a `salary_data.json` file in the repo root containing company salary benchmarks. It uses fuzzy matching to find companies by name, handling Danish/Nordic characters, legal suffixes (A/S, ApS), and common spelling variations.
+The tool reads a `salary_data.json` file in `tools/` containing company salary benchmarks. It uses fuzzy matching to find companies by name, handling Danish/Nordic characters, legal suffixes (A/S, ApS), and common spelling variations.
 
 The data format supports any index-based or absolute salary data. For example:
 - Index 100 = median salary, higher is better
@@ -61,7 +61,7 @@ The tool expects `salary_data.json` with this structure:
 
 ### Option A: Create salary_data.json manually
 
-Create the file by hand with data from any source: union statistics, Glassdoor, salary surveys, networking, or personal research.
+Create `tools/salary_data.json` by hand with data from any source: union statistics, Glassdoor, salary surveys, networking, or personal research.
 
 ### Option B: Convert from Excel
 
@@ -109,11 +109,11 @@ Start with an empty template and add companies as you research them:
 ## Usage
 
 ```bash
-python3 salary_lookup.py "Novo Nordisk"
-python3 salary_lookup.py "Ørsted" --city "Fredericia"
-python3 salary_lookup.py "COWI" --json
-python3 salary_lookup.py --list-all
-python3 salary_lookup.py --validate      # pre-flight check your salary_data.json
+python3 tools/salary_lookup.py "Novo Nordisk"
+python3 tools/salary_lookup.py "Ørsted" --city "Fredericia"
+python3 tools/salary_lookup.py "COWI" --json
+python3 tools/salary_lookup.py --list-all
+python3 tools/salary_lookup.py --validate      # pre-flight check your salary_data.json
 ```
 
 ## Important notes

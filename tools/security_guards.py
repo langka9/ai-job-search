@@ -36,8 +36,13 @@ errors: list[str] = []
 ALLOWED_PERMISSIONS = {
     "Skill(job-application-assistant)",
     "Bash(bun run:*)",
+    # Legacy root-path entries: salary_lookup.py moved to tools/ (2026-07-29),
+    # but the committed .claude/settings.json still ships these and the guard
+    # must not fail on it. Prune them in the same PR that updates settings.json.
     "Bash(python salary_lookup.py:*)",
     "Bash(python3 salary_lookup.py:*)",
+    "Bash(python tools/salary_lookup.py:*)",
+    "Bash(python3 tools/salary_lookup.py:*)",
     "Bash(pdftotext:*)",
 }
 
@@ -48,16 +53,25 @@ REQUIRED_IGNORE_RULES = [
     # to its own directory, so the state file lands under .claude/skills/... and
     # a repo-rooted rule silently fails to match it.
     "**/job_scraper/seen_jobs.json",
-    "cv/main_*.*",
+    # Per-job CV output in subdirectories (cv/<company>_<role>/main.*)
+    "cv/*/main.*",
     "!cv/main_example.tex",
-    "cover_letters/cover_*.*",
+    # Symlinks to shared fonts/assets in per-job CV subdirectories (not committed)
+    "cv/*/fonts",
+    "cv/*/assets",
+    # Per-job cover letter output in subdirectories
+    "cover_letters/*/cover.*",
+    "cover_letters/*/Cover.*",
+    # Symlinks to shared cls/fonts in per-job cover letter subdirectories (not committed)
+    "cover_letters/*/cover.cls",
+    "cover_letters/*/OpenFonts",
     "documents/cv/**",
     "documents/linkedin/**",
     "documents/diplomas/**",
     "documents/references/**",
     "documents/applications/**",
     "documents/interview/**",
-    "job_search_tracker.csv",
+    "tracker/",
 ]
 
 # Negation (re-include) rules the template legitimately ships. .gitignore is
@@ -72,6 +86,10 @@ ALLOWED_IGNORE_NEGATIONS = {
     "!cv/main_example.tex",
     "!cover_letters/cover_example.tex",
     "!documents/**/.gitkeep",
+    # Legacy: old negation for cover_letters/cover_example.tex pattern.
+    # The subdirectory pattern cover_letters/*/cover.* no longer matches
+    # cover_example.tex (it's in the parent dir), but the negation is
+    # harmless and keeps the guard consistent with .gitignore.
 }
 
 FORBIDDEN_SCRIPTS = {"preinstall", "install", "postinstall", "prepare", "prepack"}

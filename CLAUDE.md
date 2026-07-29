@@ -92,7 +92,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - 从 0 到 1 搭建可用的产品/Demo 并快速迭代验证
 
 ### Target Sectors
-- AI4S / 科学智能: 深势科技(「追光计划」二期:材料已备齐,计划 2026-07-26 飞书问卷投递)、晶泰科技、百图生科、英矽智能等
+- AI4S / 科学智能: 深势科技(已投「追光计划」二期,2026-07-27 飞书问卷)、晶泰科技、百图生科、英矽智能等
 - 大模型与 Agent 应用: 互联网/AI 公司的大模型算法与 Agent 团队
 - 生成模型 / AIGC: 图像视频生成、内容创作工具方向的算法团队
 
@@ -139,7 +139,7 @@ Skip image files (`.png`, `.jpg`, `.jpeg`) when reading source files — focus o
 ## Workflow for New Job Applications
 1. User provides a job posting (URL or text)
 2. **Always evaluate fit first**: skills match, experience match, behavioral/culture match. Present this assessment to the user before proceeding.
-3. If good fit: create targeted CV (`cv/main_<company>_<role>.tex`) and cover letter (`cover_letters/cover_<company>_<role>.tex`)
+3. If good fit: create targeted CV (`cv/<company>_<role>/main.tex`) and cover letter (`cover_letters/<company>_<role>/cover.tex`)
 4. **Verify both documents** (see Verification Checklist below)
 5. Prepare interview talking points based on the role requirements and your strengths
 

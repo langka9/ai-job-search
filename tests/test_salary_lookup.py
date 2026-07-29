@@ -7,8 +7,8 @@ from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from unittest import mock
 
-import salary_lookup
-from salary_lookup import (
+from tools import salary_lookup
+from tools.salary_lookup import (
     format_entry,
     normalize,
     anglicize,
