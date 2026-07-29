@@ -57,6 +57,7 @@ skills-lock.json
 # and a wildcard negation (!cv/main_example.*) would also re-include build
 # artifacts like main_example.pdf/.aux.
 cv/*/main.*
+!cv/*/main.tex
 !cv/main_example.tex
 cv/*/fonts
 cv/*/assets

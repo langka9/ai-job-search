@@ -1,0 +1,224 @@
+% !TEX program = xelatex
+% =============================================================================
+% 中文求职简历 — 柯熔基 · 深势科技「追光计划」二期 (AI for Science 方向)
+% 模板: templates/cv/Chinese-resume-template-work (ctexart + XeLaTeX, 1页)
+% 字体回退链: fonts/ 上传字体 → macOS 华文系列 → Windows 宋体/黑体/楷体 → Noto CJK
+% =============================================================================
+\documentclass[10pt,a4paper,fontset=none]{ctexart}
+
+% ── 字体设置 ──────────────────────────────────────────────
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
+
+\newif\ifuseuploadedcjkfonts
+\IfFileExists{fonts/STSong.ttf}{
+    \IfFileExists{fonts/STHeiti.ttf}{
+        \IfFileExists{fonts/STKaiti.ttf}{\useuploadedcjkfontstrue}{}
+    }{}
+}{}
+
+\newif\ifusesystemcjkfonts
+\IfFontExistsTF{STSong}{
+    \IfFontExistsTF{STHeiti}{
+        \IfFontExistsTF{STKaiti}{\usesystemcjkfontstrue}{}
+    }{}
+}{}
+
+\newif\ifusewindowscjkfonts
+\IfFontExistsTF{SimSun}{
+    \IfFontExistsTF{SimHei}{
+        \IfFontExistsTF{KaiTi}{\usewindowscjkfontstrue}{}
+    }{}
+}{}
+
+\ifuseuploadedcjkfonts
+    \setCJKmainfont[
+        Path = fonts/,
+        BoldFont = STHeiti.ttf,
+        ItalicFont = STKaiti.ttf
+    ]{STSong.ttf}
+    \setCJKsansfont[Path = fonts/]{STHeiti.ttf}
+    \setCJKmonofont[Path = fonts/]{STHeiti.ttf}
+\else\ifusesystemcjkfonts
+    \setCJKmainfont[
+        BoldFont = STHeiti,
+        ItalicFont = STKaiti
+    ]{STSong}
+    \setCJKsansfont{STHeiti}
+    \setCJKmonofont{STHeiti}
+\else\ifusewindowscjkfonts
+    \setCJKmainfont[
+        BoldFont = SimHei,
+        ItalicFont = KaiTi
+    ]{SimSun}
+    \setCJKsansfont{SimHei}
+    \setCJKmonofont{SimHei}
+\else
+    \setCJKmainfont[
+        BoldFont = Noto Sans CJK SC,
+        ItalicFont = Noto Serif CJK SC
+    ]{Noto Serif CJK SC}
+    \setCJKsansfont{Noto Sans CJK SC}
+    \setCJKmonofont{Noto Sans CJK SC}
+\fi\fi\fi
+
+% ── 页面布局 ──────────────────────────────────────────────
+\usepackage{geometry}
+\geometry{a4paper, left=1.5cm, right=1.5cm, top=1.2cm, bottom=1.2cm}
+
+% ── 颜色定义 ──────────────────────────────────────────────
+\usepackage{xcolor}
+\definecolor{sectioncolor}{RGB}{46,116,181}
+\definecolor{linkcolor}{RGB}{0,112,192}
+\definecolor{textcolor}{RGB}{0,0,0}
+
+% ── 标题格式 ──────────────────────────────────────────────
+\usepackage{titlesec}
+\titleformat{\section}
+    {\Large\bfseries\color{sectioncolor}}
+    {}
+    {0em}
+    {}
+    [\vspace{-0.8em}\rule{\textwidth}{1pt}]
+\titlespacing{\section}{0pt}{0.4em}{0.2em}
+
+% ── 列表格式 ──────────────────────────────────────────────
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, nosep, topsep=0.2em, itemsep=0.1em, parsep=0em}
+
+% ── 图片与排版 ────────────────────────────────────────────
+\usepackage{graphicx}
+\setkeys{Gin}{draft=false}
+\usepackage[export]{adjustbox}
+\usepackage{calc}
+
+% ── 表格 ─────────────────────────────────────────────────
+\usepackage{tabularx}
+\usepackage{multirow}
+
+% ── 图标与超链接 ──────────────────────────────────────────
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=linkcolor, urlcolor=linkcolor}
+
+% ── 全局样式 ──────────────────────────────────────────────
+\color{textcolor}
+\linespread{1.23}
+\pagestyle{empty}
+
+% ── 自定义命令 ────────────────────────────────────────────
+\newcommand{\daterange}[1]{{\textbf{#1}}}
+\newcommand{\entrytitle}[1]{{\textbf{#1}}}
+
+% ============================================================
+\begin{document}
+% ============================================================
+
+% ── 个人信息头部 ──
+\noindent
+\begin{minipage}[t]{0.7\textwidth}
+    \vspace*{-2.5em}
+    \begin{center}
+        {\Huge\bfseries\color{sectioncolor} 柯熔基} \\[0.8em]
+        \hspace{1em}
+        \begin{tabular}{@{}ll@{\hspace{0.8em}}ll@{}}
+            \textbf{到岗时间：} & 2026年8月可到岗   & \textbf{电话：} & 13431708180 \\[0.4em]
+            \textbf{求职意向：} & AI for Science 算法实习生  & \textbf{邮箱：} & kerongji999@foxmail.com \\[0.4em]
+            \textbf{个人主页：} & \multicolumn{3}{l}{\url{https://langka9.github.io/}} \\
+        \end{tabular}
+    \end{center}
+\end{minipage}%
+\begin{minipage}[t]{0.3\textwidth}
+    \vspace*{-2.5em}
+    \begin{flushright}
+        \adjustbox{valign=t, raise=-0.7em}{
+            \includegraphics[width=2.8cm,height=3.3cm,keepaspectratio]{assets/my_picture.jpg}
+        }
+    \end{flushright}
+\end{minipage}
+
+\vspace{-0.5em}
+
+% ── 教育背景 ──
+\section*{教育背景}
+\vspace{-0.5em}
+
+\noindent
+\entrytitle{华北电力大学 ｜ 人工智能（博士在读）}
+\hfill \daterange{2024.09 \textasciitilde{} 2028.06（预计）}
+
+\par\noindent
+\entrytitle{北京建筑大学 ｜ 应用统计（硕士）}
+\hfill \daterange{2021.09 \textasciitilde{} 2024.06}
+
+\par\noindent
+\entrytitle{广东海洋大学 ｜ 电气工程及其自动化（本科）}
+\hfill \daterange{2017.09 \textasciitilde{} 2021.06}
+
+\par\noindent
+$\bullet$ \textbf{学业表现：}本科 GPA 3.38，连续三年专业前 5\%；主修深度学习、机器学习、统计软件与数据分析
+
+% ── 实习经历 ──
+\section*{实习经历}
+\vspace{-0.3em}
+
+\noindent
+\entrytitle{深圳指数科技有限公司 ｜ AI 应用开发工程师}
+\hfill \daterange{2025.08 \textasciitilde{} 2025.12}
+
+\par\noindent
+$\bullet$ \textbf{设计方案系统：}设计需求驱动的设计文档生成工作流：多轮对话引导需求粒度由粗至中，经最小系统假设、正交模块化、业务规则假设与格式清洗，按知识库规模分级匹配方案，跨模型交叉校验抑制模式坍塌；小节点「生成-校验」避免误差累积。
+
+\par\noindent
+$\bullet$ \textbf{规则校验系统：}设计工具与大模型协同的业务文件规则校验：规则细化量化后先由工具初检，再按规则分组交由 LLM 节点复查；量化计算由程序化预检完成并将预检代码注入 Prompt 提升判断鲁棒性；以中间格式转换支撑两万行级文件的可靠输入，同时保留数值关系和拓扑关系；辐射式影响分析实现增量重检。
+
+\vspace{1em}
+\noindent
+\entrytitle{香港都会大学 ｜ 科研助理（科技学院）}
+\hfill \daterange{2025.02 \textasciitilde{} 2025.08}
+
+\par\noindent
+$\bullet$ \textbf{AI4S 药物虚拟筛选（ICBBB 2026，一作）：}设计 Target-specific 深度学习模型，对 102 种蛋白靶点进行药物分子活性预测，准确率超 99\%，达到 DUD-E 基准 SOTA。
+
+\par\noindent
+$\bullet$ \textbf{模型可解释性：}设计分子/靶点双层级评分函数，量化各官能团对预测结果的影响，定位与靶点结合相关的关键基团，实现可解释的虚拟筛选。
+
+\par\noindent
+$\bullet$ \textbf{多智能体教学仿真（ICMLC 2026，一作）：}基于 LangGraph 构建多智能体仿真框架：设计 IQ 调制的学习者状态转移模型与 ADHD 注意力干扰模型（11 类课堂干扰事件、按模态加权量化）；构建「掌握度 × Bloom 认知层级 × 置信度」三维结构化 JSON 知识库，以滑动窗口压缩驱动每 3 轮对话的知识更新，覆盖个体与群体学习者场景。
+
+\vspace{1em}
+\noindent
+\entrytitle{网易有道 ｜ 语音算法实习生（人工智能产品部）}
+\hfill \daterange{2024.03 \textasciitilde{} 2024.08}
+
+\par\noindent
+$\bullet$ \textbf{TTS 模型优化：}负责短剧翻译配音项目，微调 GPTSoVits 合成多角色英文音色，解决破音与情绪表达问题，音色自然度主观提升 50\%；优化数据处理流程脚本，项目效率提升至少 2 倍。
+
+\par\noindent
+$\bullet$ \textbf{NLP 与大模型微调：}微调 BERT 系列模型，通过数据清洗与消融实验将文本分类准确率提至 99\%；微调 Qwen-72B 生成 manim 解题动画代码（准确率 70\%），Streamlit 网页化落地。
+
+% ── 科研成果 ──
+\section*{科研成果（论文发表）}
+\vspace{-0.3em}
+
+\par\noindent
+$\bullet$ \textbf{AI for Science：}以第一作者发表药物虚拟筛选模型 DL-FSG（ICBBB 2026），SMILES + 3D 分子网格双表示、交叉注意力融合；一作在审 MambaDTI（ESWA），Mamba 状态空间模型两步融合与官能团级可解释性。
+
+\par\noindent
+$\bullet$ \textbf{多智能体系统：}以第一作者发表基于 LangGraph 的多智能体教学仿真框架（ICMLC 2026）：IQ 调制的学习者状态转移 + ADHD 注意力干扰量化建模，配套三维结构化知识库与滑动窗口更新机制。
+
+\par\noindent
+$\bullet$ \textbf{生成模型：}以第一作者在 IEEE TVCG（2026）、Knowledge-Based Systems（2025）等期刊发表图像修复生成论文，覆盖扩散模型、Mamba 架构、Normalizing Flow 与频域建模；另有一作论文 3 篇在审（TCSVT、TETCI、EAAI）。
+
+\par\noindent
+$\bullet$ \textbf{成果统计：}累计发表/在审论文 10 篇（第一作者 8 篇），授权发明专利 1 项（基于深度学习的大缺失率图像修复方法）。
+
+% ── 荣誉技能 ──
+\section*{荣誉技能}
+\vspace{-0.3em}
+\noindent $\bullet$ \textbf{专业技能：}Python / PyTorch；扩散模型、Mamba/状态空间模型、Transformer；LangGraph 多智能体、LLM 工作流编排（RAG、交叉校验）。
+
+\noindent $\bullet$ \textbf{获奖荣誉：}全国应用统计专业学位研究生案例大赛三等奖（2022）；京津冀数学与统计学研究生学术论坛二等奖（2023）；国家励志奖学金 3 次；蓝桥杯广东赛区 C/C++ 三等奖 2 次。
+
+\noindent $\bullet$ \textbf{证书语言：}英语 CET-6；全国计算机二级（C 语言）。
+
+\end{document}

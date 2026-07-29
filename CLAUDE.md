@@ -143,7 +143,7 @@ Skip image files (`.png`, `.jpg`, `.jpeg`) when reading source files — focus o
 4. **Verify both documents** (see Verification Checklist below)
 5. Prepare interview talking points based on the role requirements and your strengths
 
-**Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
+**Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name — except in 指数科技 project descriptions, which must never mention Claude Code (see CV 内容规则 rule 3).
 
 ## Verification Checklist
 After creating or updating a CV or cover letter, re-read the generated file and verify **all** of the following before presenting to the user. Report the results as a pass/fail checklist.
@@ -169,7 +169,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 ### Quality
 - [ ] No LaTeX syntax errors (balanced braces, correct commands)
 - [ ] No spelling or grammar errors
-- [ ] Agentic coding / AI tooling references mention **Claude Code** by name
+- [ ] Agentic coding / AI tooling references mention **Claude Code** by name (except 指数科技 project descriptions — see CV 内容规则 rule 3)
 - [ ] Cover letter is addressed to the correct person (or "Dear Hiring Manager" if unknown)
 - [ ] Cover letter fits approximately one page
 - [ ] CV section headings (`\section{...}`) and the References boilerplate line match the CV's language, not left as the English template defaults (see `05-cv-templates.md`)
@@ -213,3 +213,11 @@ Complementing `memory/` (per-task code logic, changelog-style), this section cov
   - `docs/solutions/` = how to solve this class of problem, what reusable patterns exist (problem-centered, knowledge-base-style, cross-task reuse).
   - Both must be done; they do not replace each other.
 - **Maintenance**: As the codebase evolves, periodically run `/ce-compound-refresh` to audit `docs/solutions/`, removing stale / duplicate / superseded entries.
+
+## CV 内容规则
+
+以下规则必须在生成或修改 CV、求职信、个人主页时遵守：
+
+1. **指数科技项目表述约束**：不要在 CV、求职信或个人主页中写入过于直白的实现细节 `参数→JSON、连接关系→Mermaid` 或 `小库 Prompt 注入 / 大库 RAG 检索`。应使用概括性表述（如「中间格式转换」「结合知识库检索（RAG）增强方案生成」），避免面试官觉得工作过于简单。
+2. **CV 子目录资源必须使用软链接**：每个 `cv/{job}/` 目录下的 `assets` 和 `fonts` 必须是指向 `cv/assets` 和 `cv/fonts` 的符号链接，不得复制完整文件。若云同步工具（如 BaiduSyncdisk）将符号链接展平为普通目录，应删除副本并重新创建符号链接。`cv/{job}/assets` 和 `cv/{job}/fonts` 已被 `.gitignore` 忽略，无需提交。
+3. **指数科技项目不提及 Claude Code**：在 CV、求职信或个人主页中描述指数科技（深圳指数科技有限公司）项目时，不要写出 Claude Code（如「以 Claude Code 为核心开发工具」「Claude Code 三层知识工程」）。该技术细节太直白，会让面试官觉得工作很简单；应聚焦系统方法论本身（工作流拆分、校验机制、影响分析等）。

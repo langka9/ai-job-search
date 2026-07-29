@@ -1,0 +1,221 @@
+% !TEX program = xelatex
+% =============================================================================
+% 中文求职简历 — 柯熔基 · 港科大 特殊教育方向 (AI 辅助特殊教育)
+% 模板: templates/cv/Chinese-resume-template-work (ctexart + XeLaTeX, 1页)
+% 字体回退链: fonts/ 上传字体 → macOS 华文系列 → Windows 宋体/黑体/楷体 → Noto CJK
+% =============================================================================
+\documentclass[10pt,a4paper,fontset=none]{ctexart}
+
+% ── 字体设置 ──────────────────────────────────────────────
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
+
+\newif\ifuseuploadedcjkfonts
+\IfFileExists{fonts/STSong.ttf}{
+    \IfFileExists{fonts/STHeiti.ttf}{
+        \IfFileExists{fonts/STKaiti.ttf}{\useuploadedcjkfontstrue}{}
+    }{}
+}{}
+
+\newif\ifusesystemcjkfonts
+\IfFontExistsTF{STSong}{
+    \IfFontExistsTF{STHeiti}{
+        \IfFontExistsTF{STKaiti}{\usesystemcjkfontstrue}{}
+    }{}
+}{}
+
+\newif\ifusewindowscjkfonts
+\IfFontExistsTF{SimSun}{
+    \IfFontExistsTF{SimHei}{
+        \IfFontExistsTF{KaiTi}{\usewindowscjkfontstrue}{}
+    }{}
+}{}
+
+\ifuseuploadedcjkfonts
+    \setCJKmainfont[
+        Path = fonts/,
+        BoldFont = STHeiti.ttf,
+        ItalicFont = STKaiti.ttf
+    ]{STSong.ttf}
+    \setCJKsansfont[Path = fonts/]{STHeiti.ttf}
+    \setCJKmonofont[Path = fonts/]{STHeiti.ttf}
+\else\ifusesystemcjkfonts
+    \setCJKmainfont[
+        BoldFont = STHeiti,
+        ItalicFont = STKaiti
+    ]{STSong}
+    \setCJKsansfont{STHeiti}
+    \setCJKmonofont{STHeiti}
+\else\ifusewindowscjkfonts
+    \setCJKmainfont[
+        BoldFont = SimHei,
+        ItalicFont = KaiTi
+    ]{SimSun}
+    \setCJKsansfont{SimHei}
+    \setCJKmonofont{SimHei}
+\else
+    \setCJKmainfont[
+        BoldFont = Noto Sans CJK SC,
+        ItalicFont = Noto Serif CJK SC
+    ]{Noto Serif CJK SC}
+    \setCJKsansfont{Noto Sans CJK SC}
+    \setCJKmonofont{Noto Sans CJK SC}
+\fi\fi\fi
+
+% ── 页面布局 ──────────────────────────────────────────────
+\usepackage{geometry}
+\geometry{a4paper, left=1.5cm, right=1.5cm, top=1.2cm, bottom=1.2cm}
+
+% ── 颜色定义 ──────────────────────────────────────────────
+\usepackage{xcolor}
+\definecolor{sectioncolor}{RGB}{46,116,181}
+\definecolor{linkcolor}{RGB}{0,112,192}
+\definecolor{textcolor}{RGB}{0,0,0}
+
+% ── 标题格式 ──────────────────────────────────────────────
+\usepackage{titlesec}
+\titleformat{\section}
+    {\Large\bfseries\color{sectioncolor}}
+    {}
+    {0em}
+    {}
+    [\vspace{-0.8em}\rule{\textwidth}{1pt}]
+\titlespacing{\section}{0pt}{0.4em}{0.2em}
+
+% ── 列表格式 ──────────────────────────────────────────────
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, nosep, topsep=0.2em, itemsep=0.1em, parsep=0em}
+
+% ── 图片与排版 ────────────────────────────────────────────
+\usepackage{graphicx}
+\setkeys{Gin}{draft=false}
+\usepackage[export]{adjustbox}
+\usepackage{calc}
+
+% ── 表格 ─────────────────────────────────────────────────
+\usepackage{tabularx}
+\usepackage{multirow}
+
+% ── 图标与超链接 ──────────────────────────────────────────
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=linkcolor, urlcolor=linkcolor}
+
+% ── 全局样式 ──────────────────────────────────────────────
+\color{textcolor}
+\linespread{1.28}
+\pagestyle{empty}
+
+% ── 自定义命令 ────────────────────────────────────────────
+\newcommand{\daterange}[1]{{\textbf{#1}}}
+\newcommand{\entrytitle}[1]{{\textbf{#1}}}
+
+% ============================================================
+\begin{document}
+% ============================================================
+
+% ── 个人信息头部 ──
+\noindent
+\begin{minipage}[t]{0.7\textwidth}
+    \vspace*{-2.5em}
+    \begin{center}
+        {\Huge\bfseries\color{sectioncolor} 柯熔基} \\[0.8em]
+        \hspace{1em}
+        \begin{tabular}{@{}ll@{\hspace{0.8em}}ll@{}}
+            \textbf{到岗时间：} & 远程可立即参与 & \textbf{电话：} & 13431708180 \\[0.4em]
+            \textbf{求职意向：} & AI 辅助特殊教育 & \textbf{邮箱：} & kerongji999@foxmail.com \\[0.4em]
+            \textbf{个人主页：} & \multicolumn{3}{l}{\url{https://langka9.github.io/}} \\
+        \end{tabular}
+    \end{center}
+\end{minipage}%
+\begin{minipage}[t]{0.3\textwidth}
+    \vspace*{-2.5em}
+    \begin{flushright}
+        \adjustbox{valign=t, raise=-0.7em}{
+            \includegraphics[width=2.8cm,height=3.3cm,keepaspectratio]{assets/my_picture.jpg}
+        }
+    \end{flushright}
+\end{minipage}
+
+\vspace{-0.5em}
+
+% ── 教育背景 ──
+\section*{教育背景}
+\vspace{-0.5em}
+
+\noindent
+\entrytitle{华北电力大学 ｜ 人工智能（博士在读）}
+\hfill \daterange{2024.09 \textasciitilde{} 2028.06（预计）}
+
+\par\noindent
+\entrytitle{北京建筑大学 ｜ 应用统计（硕士）}
+\hfill \daterange{2021.09 \textasciitilde{} 2024.06}
+
+\par\noindent
+\entrytitle{广东海洋大学 ｜ 电气工程及其自动化（本科）}
+\hfill \daterange{2017.09 \textasciitilde{} 2021.06}
+
+\par\noindent
+$\bullet$ \textbf{学业表现：}本科 GPA 3.38，连续三年专业前 5\%；研究主线为多模态行为信号建模、学习者状态识别与个性化干预
+
+% ── 科研成果 ──
+\section*{科研成果（论文发表）}
+\vspace{-0.3em}
+
+\par\noindent
+$\bullet$ \textbf{多智能体教学仿真（ICMLC 2026，一作）：}基于 LangGraph 构建多智能体仿真框架：设计 IQ 调制的学习者状态转移模型与 ADHD 注意力干扰模型（11 类课堂干扰事件、按模态加权量化、经认知负荷折减分级）；构建「掌握度 × Bloom 认知层级 × 置信度」三维结构化 JSON 知识库，以滑动窗口压缩驱动每 3 轮对话的个性化干预策略更新，覆盖个体与群体学习者场景。
+
+\par\noindent
+$\bullet$ \textbf{AI4S 深度学习（ICBBB 2026，一作）：}设计 Target-specific 深度学习模型，对 102 种蛋白靶点进行活性预测，准确率超 99\%（DUD-E SOTA）；该工作证明跨模态特征融合（序列 + 空间网格两步融合）与可解释评分函数的设计能力，可迁移至多模态行为信号建模。
+
+\par\noindent
+$\bullet$ \textbf{生成模型与计算机视觉（IEEE TVCG 2026，一作；KBS 2025，一作）：}以第一作者在 IEEE TVCG、Knowledge-Based Systems 发表图像修复生成论文，方法覆盖扩散模型、Mamba/状态空间模型、Normalizing Flow 与频域建模；另有一作论文 4 篇在审（TCSVT/TETCI/EAAI 等）。
+
+\par\noindent
+$\bullet$ \textbf{成果统计：}累计发表/在审论文 10 篇（第一作者 8 篇），授权发明专利 1 项。
+
+% ── 实习经历 ──
+\section*{实习与科研经历}
+\vspace{-0.3em}
+
+\noindent
+\entrytitle{香港都会大学 · 科技学院 ｜ 科研助理}
+\hfill \daterange{2025.02 \textasciitilde{} 2025.08}
+
+\par\noindent
+$\bullet$ \textbf{多模态学习状态识别：}基于 LangGraph 构建多智能体教学仿真，以多模态行为信号（注意力事件 + 应答表现）量化学习者状态转移，实时识别「掌握 / 困惑 / 陌生」三类认知状态，为个性化干预提供可计算的决策依据。
+
+\par\noindent
+$\bullet$ \textbf{个性化干预在线优化：}设计「掌握度 × Bloom × 置信度」三维知识库与滑动窗口压缩机制，每 3 轮对话增量更新干预策略；仿真把数周真人教学实验压缩至约 3 小时，复现出「注意力约束压倒智力容量」的真实学习规律。
+
+\par\noindent
+$\bullet$ \textbf{仿真教学模式：}框架支持一对一与一对多（200 名学生、资源受限）课堂配置，评估 AI 助教在群体教学中的干预效果，为辅助教学系统长期效果评估提供可复算指标。
+
+\vspace{1em}
+\noindent
+\entrytitle{网易有道 · 人工智能产品部 ｜ 语音算法实习生}
+\hfill \daterange{2024.03 \textasciitilde{} 2024.08}
+
+\par\noindent
+$\bullet$ \textbf{语音交互技术：}微调 GPTSoVits 合成多角色英文音色，解决破音与情绪表达问题，音色自然度主观提升 50\%；语音交互是多模态感知的关键模态，可迁移至阅读障碍儿童的语音交互辅助训练。
+
+\par\noindent
+$\bullet$ \textbf{NLP 与大模型微调：}微调 BERT 系列模型将文本分类准确率提至 99\%；微调 Qwen-72B 生成解题动画代码（准确率 70\%），Streamlit 网页化落地。
+
+\vspace{1em}
+\noindent
+\entrytitle{深圳指数科技有限公司 ｜ AI 应用开发工程师}
+\hfill \daterange{2025.08 \textasciitilde{} 2025.12}
+
+\par\noindent
+$\bullet$ \textbf{LLM 工作流编排：}设计两条 LLM 工作流（设计文档生成 + 规则校验）：多轮对话引导需求细化、跨模型交叉校验抑制模式坍塌、小节点「生成-校验」避免误差累积，以中间格式转换支撑两万行级业务文件的可靠校验。
+
+% ── 荣誉技能 ──
+\section*{荣誉技能}
+\vspace{-0.3em}
+\noindent $\bullet$ \textbf{专业技能：}Python / PyTorch；多模态行为信号建模、学习者状态识别、个性化干预在线优化；LangGraph 多智能体、LLM 工作流编排；扩散模型、Mamba/状态空间模型、计算机视觉。
+
+\noindent $\bullet$ \textbf{获奖荣誉：}全国应用统计专业学位研究生案例大赛三等奖（2022）；京津冀数学与统计学研究生学术论坛二等奖（2023）；国家励志奖学金 3 次。
+
+\noindent $\bullet$ \textbf{证书语言：}英语 CET-6；全国计算机二级（C 语言）。
+
+\end{document}
