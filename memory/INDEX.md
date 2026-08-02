@@ -19,3 +19,6 @@
 | 2026-07-29 | TwoNewCV：HKUST特殊教育 + Nature AI Lab RA 双岗位中英4简历 + 主页i18n + UrbanVision Demo | cv/, demo/nature_ai_lab/, documents/homepage/, documents/postings/ | [2026-07-29-two-new-cv-hkust-natureailab.md](2026-07-29-two-new-cv-hkust-natureailab.md) |
 | 2026-07-29 | TwoNewCV 问题修复：Index Tech 表述约束 + CV 软链接 + UrbanRestore 图像生成 Demo | cv/, demo/nature_ai_lab/, documents/homepage/, CLAUDE.md, AGENTS.md | [2026-07-29-two-new-cv-problem-fixes.md](2026-07-29-two-new-cv-problem-fixes.md) |
 | 2026-07-29 | TwoNewCV_Problem2 修复：4 简历去 Claude Code + 量化结果补强 + CLAUDE.md 规则 3 与 AGENTS.md 同步 | cv/, CLAUDE.md, AGENTS.md, docs/solutions/ | [2026-07-29-two-new-cv-problem2-fixes.md](2026-07-29-two-new-cv-problem2-fixes.md) |
+| 2026-07-30 | HKUST + Nature AI Lab 英文 Cover Letters（cover.cls 首次 per-job 落地 + 软链接 + 称呼核实） | cover_letters/, docs/solutions/ | [2026-07-30-cover-letters-hkust-natureailab.md](2026-07-30-cover-letters-hkust-natureailab.md) |
+| 2026-07-31 | MockInterview.md 12 题中文回答下补英文对照（全角/半角标点坑 + 术语译法表） | MockInterview.md, memory/ | [2026-07-31-mockinterview-en-translations.md](2026-07-31-mockinterview-en-translations.md) |
+| 2026-08-01 | MMLab AI4S 面试准备：17 项目五维度展开 + 必问题脚本（TSAD/PINet/manim 补全，ShiftFlow CVLB 修正） | Interview_Prep_MMLab_AI4S.md, documents/references/ | [2026-08-01-mmlab-ai4s-interview-prep.md](2026-08-01-mmlab-ai4s-interview-prep.md) |

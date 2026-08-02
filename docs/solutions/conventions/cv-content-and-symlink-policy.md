@@ -71,6 +71,17 @@ Get-Item cv\*\fonts | Select-Object FullName, LinkType
 Get-Item cv\*\assets | Select-Object FullName, LinkType
 ```
 
+`cover_letters/<company>_<role>/` 同理，但需要的是 `cover.cls`（**文件**链接）和 `OpenFonts`（**目录**链接）两个符号链接，指向 `cover_letters/` 下的同名主副本：
+
+```powershell
+$base = "D:\BaiduSyncdisk\code\MyDemo\ai-job-search\cover_letters"
+foreach ($job in @('<company>_<role>')) {
+    New-Item -ItemType Directory -Force "$base\$job"
+    New-Item -ItemType SymbolicLink -Path "$base\$job\cover.cls" -Target "$base\cover.cls"
+    New-Item -ItemType SymbolicLink -Path "$base\$job\OpenFonts" -Target "$base\OpenFonts"
+}
+```
+
 ### 3. 同步后检查
 
 `.gitignore` 已忽略 `cv/*/fonts` 和 `cv/*/assets`。每次发现目录变回普通文件夹时，执行上述删除+重建流程。
