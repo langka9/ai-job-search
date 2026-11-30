@@ -114,7 +114,7 @@ conda activate job
 If a command fails with `ModuleNotFoundError` or `command not found`, check that `conda activate job` was run first.
 
 ## PDF Parsing
-When you need to parse, extract text from, or read the content of a PDF file (e.g., a job posting received as PDF, a candidate document, or any other PDF), **always use the `/pdf-converter` skill** instead of the Read tool or other ad-hoc methods. The `/pdf-converter` skill (powered by MinerU) handles OCR, tables, formulas, and 80+ languages reliably.
+When you need to parse, extract text from, or read the content of a PDF file (e.g., a job posting received as PDF, a candidate document, or any other PDF), **always use the `/pdf-converter` skill** instead of the Read tool or other ad-hoc methods. The `/pdf-converter` skill with `extract` mode (powered by MinerU) handles OCR, tables, formulas, and 80+ languages reliably.
 
 ## Work Portfolio Reference Rule
 
@@ -220,4 +220,5 @@ Complementing `memory/` (per-task code logic, changelog-style), this section cov
 
 1. **指数科技项目表述约束**：不要在 CV、求职信或个人主页中写入过于直白的实现细节 `参数→JSON、连接关系→Mermaid` 或 `小库 Prompt 注入 / 大库 RAG 检索`。应使用概括性表述（如「中间格式转换」「结合知识库检索（RAG）增强方案生成」），避免面试官觉得工作过于简单。
 2. **CV 子目录资源必须使用软链接**：每个 `cv/{job}/` 目录下的 `assets` 和 `fonts` 必须是指向 `cv/assets` 和 `cv/fonts` 的符号链接，不得复制完整文件。若云同步工具（如 BaiduSyncdisk）将符号链接展平为普通目录，应删除副本并重新创建符号链接。`cv/{job}/assets` 和 `cv/{job}/fonts` 已被 `.gitignore` 忽略，无需提交。
-3. **指数科技项目不提及 Claude Code**：在 CV、求职信或个人主页中描述指数科技（深圳指数科技有限公司）项目时，不要写出 Claude Code（如「以 Claude Code 为核心开发工具」「Claude Code 三层知识工程」）。该技术细节太直白，会让面试官觉得工作很简单；应聚焦系统方法论本身（工作流拆分、校验机制、影响分析等）。
+3. 编译 tex 的时候，编译器在`D:\Software\texlive\2026`目录中。
+4. **指数科技项目不提及 Claude Code**：在 CV、求职信或个人主页中描述指数科技（深圳指数科技有限公司）项目时，不要写出 Claude Code（如「以 Claude Code 为核心开发工具」「Claude Code 三层知识工程」）。该技术细节太直白，会让面试官觉得工作很简单；应聚焦系统方法论本身（工作流拆分、校验机制、影响分析等）。
