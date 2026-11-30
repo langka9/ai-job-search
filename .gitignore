@@ -102,3 +102,8 @@ upskill/*.md
 .superpowers/
 .claude/settings.json*
 .claude/settings.json
+
+# Local resource junctions used by the Xiongan Chinese CV variants
+cv/xiongan/*/Font/
+cv/xiongan/*/assets/
+cv/xiongan/*/fonts/

@@ -1,0 +1,42 @@
+\logosection{\faGraduationCap}{教育背景}
+\datedline{\textbf{华北电力大学｜人工智能（博士在读）}}{\dateRange{2024.09}{2028.06（预计）}}
+\datedline{\textbf{北京建筑大学｜应用统计（硕士）}}{\dateRange{2021.09}{2024.06}}
+\datedline{\textbf{广东海洋大学｜电气工程及其自动化（本科）}}{\dateRange{2017.09}{2021.06}}
+\begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{学业表现：}本科 GPA 3.38，连续三年专业前 5\%；主修深度学习、机器学习、统计软件与数据分析。
+\end{itemize}
+
+\logosection{\faSuitcase}{实习经历}
+\datedline{\textbf{深圳指数科技有限公司｜AI 应用开发工程师}}{\dateRange{2025.08}{2025.12}}
+\begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{设计方案系统：}设计需求驱动的设计文档生成工作流：多轮对话引导需求粒度由粗至中，经最小系统假设、正交模块化、业务规则假设与格式清洗，按知识库规模分级匹配方案，跨模型交叉校验抑制模式坍塌；小节点「生成-校验」避免误差累积。
+  \item \textbf{规则校验系统：}设计工具与大模型协同的业务文件规则校验：规则细化量化后先由工具初检，再按规则分组交由 LLM 节点复查；量化计算由程序化预检完成并将预检代码注入 Prompt 提升判断鲁棒性；以中间格式转换支撑两万行级文件的可靠输入，同时保留数值关系和拓扑关系；辐射式影响分析实现增量重检。
+\end{itemize}
+
+\datedline{\textbf{香港都会大学｜科研助理（科技学院）}}{\dateRange{2025.02}{2025.08}}
+\begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{AI4S 药物虚拟筛选（ICBBB 2026，一作）：}设计 Target-specific 深度学习模型，对 102 种蛋白靶点进行药物分子活性预测，准确率超 99\%，达到 DUD-E 基准 SOTA。
+  \item \textbf{模型可解释性：}设计分子/靶点双层级评分函数，量化各官能团对预测结果的影响，定位与靶点结合相关的关键基团，实现可解释的虚拟筛选。
+  \item \textbf{多智能体教学仿真（ICMLC 2026，一作）：}基于 LangGraph 构建多智能体仿真框架：设计 IQ 调制的学习者状态转移模型与 ADHD 注意力干扰模型（11 类课堂干扰事件、按模态加权量化）；构建「掌握度 × Bloom 认知层级 × 置信度」三维结构化 JSON 知识库，以滑动窗口压缩驱动每 3 轮对话的知识更新，覆盖个体与群体学习者场景。
+\end{itemize}
+
+\datedline{\textbf{网易有道｜语音算法实习生（人工智能产品部）}}{\dateRange{2024.03}{2024.08}}
+\begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{TTS 模型优化：}负责短剧翻译配音项目，微调 GPTSoVits 合成多角色英文音色，解决破音与情绪表达问题，音色自然度主观提升 50\%；优化数据处理流程脚本，项目效率提升至少 2 倍。
+  \item \textbf{NLP 与大模型微调：}微调 BERT 系列模型，通过数据清洗与消融实验将文本分类准确率提至 99\%；微调 Qwen-72B 生成 manim 解题动画代码（准确率 70\%），Streamlit 网页化落地。
+\end{itemize}
+
+\logosection{\faInstitution}{科研成果（论文发表）}
+\begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{AI for Science：}以第一作者发表药物虚拟筛选模型 DL-FSG（ICBBB 2026），SMILES + 3D 分子网格双表示、交叉注意力融合；一作在审 MambaDTI（ESWA），Mamba 状态空间模型两步融合与官能团级可解释性。
+  \item \textbf{多智能体系统：}以第一作者发表基于 LangGraph 的多智能体教学仿真框架（ICMLC 2026）：IQ 调制的学习者状态转移 + ADHD 注意力干扰量化建模，配套三维结构化知识库与滑动窗口更新机制。
+  \item \textbf{生成模型：}以第一作者在 IEEE TVCG（2026）、Knowledge-Based Systems（2025）等期刊发表图像修复生成论文，覆盖扩散模型、Mamba 架构、Normalizing Flow 与频域建模；另有一作论文 3 篇在审（TCSVT、TETCI、EAAI）。
+  \item \textbf{成果统计：}累计发表/在审论文 10 篇（第一作者 8 篇），授权发明专利 1 项（基于深度学习的大缺失率图像修复方法）。
+\end{itemize}
+
+\logosection{\faCogs}{荣誉技能}
+\begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{专业技能：}Python / PyTorch；扩散模型、Mamba/状态空间模型、Transformer；LangGraph 多智能体、LLM 工作流编排（RAG、交叉校验）。
+  \item \textbf{获奖荣誉：}全国应用统计专业学位研究生案例大赛三等奖（2022）；京津冀数学与统计学研究生学术论坛二等奖（2023）；国家励志奖学金 3 次；蓝桥杯广东赛区 C/C++ 三等奖 2 次。
+  \item \textbf{证书语言：}英语 CET-6；全国计算机二级（C 语言）。
+\end{itemize}
