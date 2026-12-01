@@ -5,3 +5,10 @@
 - AFH-LR：通过线性规划算法解决丝印重叠问题。
 2. 根据更新后的更新`documents\references\internship_work\ShenzhenIndexTech.md`，更新`cv\xiongan\company\main.tex`和`cv\xiongan\university\main.tex`简历中对深圳指数科技公司的经历描述；同时也要更新`documents\homepage`（中英文版本均要更新）中对深圳指数科技公司的经历描述。更新后的简历可以为两页，但最好保持一页。
 3. 在`cv\xiongan\university\main.tex`简历中，要详细列出我的所有的在审和发表论文，参考`documents\homepage`。更新后的简历可以为两页，但最好保持一页。
+## 产物路径
+
+- 实习工作摘要：`documents/references/internship_work/ShenzhenIndexTech.md`
+- 公司版简历：`cv/xiongan/company/main.tex`、`cv/xiongan/company/body.tex`、`cv/xiongan/company/main.pdf`
+- 高校版简历：`cv/xiongan/university/main.tex`、`cv/xiongan/university/body.tex`、`cv/xiongan/university/main.pdf`
+- 中英文个人主页：`documents/homepage/index.html`
+- 任务记录：`memory/2026-12-01-index-experience-xiongan.md`、`memory/2026-12-01-xiongan-broader-profile.md`、`memory/2026-12-01-xiongan-index-details.md`
