@@ -41,6 +41,8 @@ Over time the summary had drifted far past that policy line. It contained micros
 
 ## Guidance
 
+For new technical work that crosses the established confidentiality boundary, preserve the sequence of decisions at the generic-method level: describe requirement decomposition, staged retrieval of objects and relationships, metadata-based reconstruction, and layout optimization without naming the underlying product, domain, or internal project. Apply the same abstraction to both languages of a public profile and to CVs, then check all outputs against the prohibited-term inventory.
+
 Follow these steps in order when rewriting a portfolio summary for confidentiality.
 
 1. **Locate the confidentiality policy before touching anything.** The directory README of the `*_work/` folder is the policy source of truth. Read it and treat its wording as a hard constraint, not a style preference. Here: technologies and methods yes, specific business no.

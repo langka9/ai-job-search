@@ -23,3 +23,6 @@
 | 2026-07-31 | MockInterview.md 12 题中文回答下补英文对照（全角/半角标点坑 + 术语译法表） | MockInterview.md, memory/ | [2026-07-31-mockinterview-en-translations.md](2026-07-31-mockinterview-en-translations.md) |
 | 2026-08-01 | MMLab AI4S 面试准备：17 项目五维度展开 + 必问题脚本（TSAD/PINet/manim 补全，ShiftFlow CVLB 修正） | Interview_Prep_MMLab_AI4S.md, documents/references/ | [2026-08-01-mmlab-ai4s-interview-prep.md](2026-08-01-mmlab-ai4s-interview-prep.md) |
 | 2026-11-30 | 雄安招聘会公司/高校双版本照片简历 | cv/xiongan/, .gitignore, docs/solutions/, memory/ | [2026-11-30-xiongan-cvs.md](2026-11-30-xiongan-cvs.md) |
+| 2026-12-01 | 指数科技经历保密补充与雄安简历论文清单 | documents/references/, documents/homepage/, cv/xiongan/ | [2026-12-01-index-experience-xiongan.md](2026-12-01-index-experience-xiongan.md) |
+| 2026-12-01 | 恢复指数科技经历并拓宽高校简历研究方向 | cv/xiongan/, documents/homepage/ | [2026-12-01-xiongan-broader-profile.md](2026-12-01-xiongan-broader-profile.md) |
+| 2026-12-01 | 细化指数科技经历与高校版排版 | cv/xiongan/, documents/homepage/ | [2026-12-01-xiongan-index-details.md](2026-12-01-xiongan-index-details.md) |

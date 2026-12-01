@@ -3,19 +3,19 @@
 \documentclass{setting}
 \begin{document}
 \pagenumbering{gobble}
+\enlargethispage{2\baselineskip}
 
 % 采用照片版模板的右上角头像；不显示示例学校 Logo 和页脚。
 \begin{tikzpicture}[remember picture, overlay]
   \node[anchor = north east] at ($(current page.north east)+(-1.2cm,-0.8cm)$)
-    {\includegraphics[height=3.2cm]{assets/my_picture.jpg}};
+    {\includegraphics[height=2.5cm]{assets/my_picture.jpg}};
 \end{tikzpicture}%
 
 \begin{minipage}[t]{0.76\textwidth}
   \name{柯熔基}
   \contactInfo{13431708180}{kerongji999@foxmail.com}{https://langka9.github.io/}
-  \centerline{\small\textbf{求职意向：}AI for Science 算法实习生}
 \end{minipage}
 
-\vspace{-0.45em}
+\vspace{0.8em}
 \input{body}
 \end{document}

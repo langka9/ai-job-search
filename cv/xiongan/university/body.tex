@@ -3,39 +3,43 @@
 \datedline{\textbf{北京建筑大学｜应用统计（硕士）}}{\dateRange{2021.09}{2024.06}}
 \datedline{\textbf{广东海洋大学｜电气工程及其自动化（本科）}}{\dateRange{2017.09}{2021.06}}
 \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
-  \item \textbf{学业表现：}本科 GPA 3.38，连续三年专业前 5\%；研究主线为多模态行为信号建模、学习者状态识别与个性化干预。
+  \item \textbf{本科学业表现：}GPA 3.38，连续三年专业前 5\%。
+  \item \textbf{研究主线：}条件图像生成、文本图像对齐、多模态行为信号建模、虚拟筛选。
 \end{itemize}
 
-\logosection{\faInstitution}{科研成果（论文发表）}
+\logosection{\faInstitution}{科研成果（发表与在审论文）}
 \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
-  \item \textbf{多智能体教学仿真（ICMLC 2026，一作）：}基于 LangGraph 构建多智能体仿真框架：设计 IQ 调制的学习者状态转移模型与 ADHD 注意力干扰模型（11 类课堂干扰事件、按模态加权量化、经认知负荷折减分级）；构建「掌握度 × Bloom 认知层级 × 置信度」三维结构化 JSON 知识库，以滑动窗口压缩驱动每 3 轮对话的个性化干预策略更新，覆盖个体与群体学习者场景。
-  \item \textbf{AI4S 深度学习（ICBBB 2026，一作）：}设计 Target-specific 深度学习模型，对 102 种蛋白靶点进行活性预测，准确率超 99\%（DUD-E SOTA）；该工作证明跨模态特征融合（序列 + 空间网格两步融合）与可解释评分函数的设计能力，可迁移至多模态行为信号建模。
-  \item \textbf{生成模型与计算机视觉（IEEE TVCG 2026，一作；KBS 2025，一作）：}以第一作者在 IEEE TVCG、Knowledge-Based Systems 发表图像修复生成论文，方法覆盖扩散模型、Mamba/状态空间模型、Normalizing Flow 与频域建模；另有一作论文 4 篇在审（TCSVT/TETCI/EAAI 等）。
-  \item \textbf{成果统计：}累计发表/在审论文 10 篇（第一作者 8 篇），授权发明专利 1 项。
+  \item DL-FSG: Deep Learning on Fusion of Chemical Sequences and Molecular Grids for Target-Specific Virtual Screening. \textit{ICBBB}, 2026（一作；已发表）。
+  \item Simulating ADHD Learners: A Multi-Agent Framework for Evaluating AI Teaching Assistants. \textit{ICMLC}, 2026（一作；已发表）。
+  \item SegPainter: User-Controllable Face Inpainting via Mamba with Semantic-Guided State Space Model. \textit{IEEE TVCG}, 2026（一作；已发表）。
+  \item TRDM: Text-Referenced Residual Diffusion Model for Text Image Inpainting. \textit{KBS}, 2025（一作；已发表）。
+  \item AFNN: Adaptive Fourier Neural Network for Large-Mask Image Inpainting. \textit{JIFS}, 2024（二作；已发表）。
+  \item \textbf{在审期刊：}ESWA（一作）、IEEE TCSVT（一作）、IEEE TETCI（一作）、EAAI（一作）、IEEE TMM（二作）。
 \end{itemize}
 
 \logosection{\faSuitcase}{实习与科研经历}
 \datedline{\textbf{香港都会大学·科技学院｜科研助理}}{\dateRange{2025.02}{2025.08}}
 \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
-  \item \textbf{多模态学习状态识别：}基于 LangGraph 构建多智能体教学仿真，以多模态行为信号（注意力事件 + 应答表现）量化学习者状态转移，实时识别「掌握 / 困惑 / 陌生」三类认知状态，为个性化干预提供可计算的决策依据。
-  \item \textbf{个性化干预在线优化：}设计「掌握度 × Bloom × 置信度」三维知识库与滑动窗口压缩机制，每 3 轮对话增量更新干预策略；仿真把数周真人教学实验压缩至约 3 小时，复现出「注意力约束压倒智力容量」的真实学习规律。
-  \item \textbf{仿真教学模式：}框架支持一对一与一对多（200 名学生、资源受限）课堂配置，评估 AI 助教在群体教学中的干预效果，为辅助教学系统长期效果评估提供可复算指标。
+  \item \textbf{AI4S 虚拟筛选：}设计靶点特异性深度学习模型，融合分子序列与三维网格表示，对 102 种蛋白靶点进行活性预测；DUD-E 基准 AUC 0.991，设计分子与靶点双层级可解释评分。
+  \item \textbf{多智能体与行为建模：}基于 LangGraph 构建教学仿真框架，结合学习者状态转移与注意力干扰建模；设计三维知识库和滑动窗口更新机制，支持个体及群体场景。
 \end{itemize}
 
 \datedline{\textbf{网易有道·人工智能产品部｜语音算法实习生}}{\dateRange{2024.03}{2024.08}}
 \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
-  \item \textbf{语音交互技术：}微调 GPTSoVits 合成多角色英文音色，解决破音与情绪表达问题，音色自然度主观提升 50\%；语音交互是多模态感知的关键模态，可迁移至阅读障碍儿童的语音交互辅助训练。
+  \item \textbf{语音合成：}微调 GPTSoVits 合成多角色英文音色，改善破音与情绪表达，音色自然度主观提升 50\%；优化数据处理流程，项目效率提升至少 2 倍。
   \item \textbf{NLP 与大模型微调：}微调 BERT 系列模型将文本分类准确率提至 99\%；微调 Qwen-72B 生成解题动画代码（准确率 70\%），Streamlit 网页化落地。
 \end{itemize}
 
 \datedline{\textbf{深圳指数科技有限公司｜AI 应用开发工程师}}{\dateRange{2025.08}{2025.12}}
 \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
-  \item \textbf{LLM 工作流编排：}设计两条 LLM 工作流（设计文档生成 + 规则校验）：多轮对话引导需求细化、跨模型交叉校验抑制模式坍塌、小节点「生成-校验」避免误差累积，以中间格式转换支撑两万行级业务文件的可靠校验。
+  \item \textbf{设计生成与规则校验：}通过多轮对话细化需求，结合最小假设、模块化、知识库检索与跨模型交叉校验生成设计方案；结合工具初检、程序化预检和大模型复查，利用影响分析实现增量重检。
+  \item \textbf{连接图生成：}根据简单需求生成复杂连接关系图；搭建元件库与连接知识检索系统，以需求模块化和最小假设补全完善转换流程；独立设计元件连接协议，量化表示复杂连接关系并统一格式管理。
+  \item \textbf{三维建模与布局优化：}创建 3D 元数据生成系统，接入 3D 渲染引擎补全缺失的元件模型；通过线性规划解决布局重叠问题。
 \end{itemize}
 
 \logosection{\faCogs}{荣誉技能}
 \begin{itemize}[leftmargin=*, topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
-  \item \textbf{专业技能：}Python / PyTorch；多模态行为信号建模、学习者状态识别、个性化干预在线优化；LangGraph 多智能体、LLM 工作流编排；扩散模型、Mamba/状态空间模型、计算机视觉。
+  \item \textbf{专业技能：}Python / PyTorch；条件图像生成、文本图像对齐、计算机视觉；扩散模型、Mamba/状态空间模型、Normalizing Flow；分子建模与虚拟筛选；LangGraph 多智能体与 LLM 工作流。
   \item \textbf{获奖荣誉：}全国应用统计专业学位研究生案例大赛三等奖（2022）；京津冀数学与统计学研究生学术论坛二等奖（2023）；国家励志奖学金 3 次。
   \item \textbf{证书语言：}英语 CET-6；全国计算机二级（C 语言）。
 \end{itemize}
